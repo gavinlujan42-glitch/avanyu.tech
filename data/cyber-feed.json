@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T10:53:26.641550+00:00",
+  "updated": "2026-11-29T19:05:15.864394+00:00",
   "item_count": 74,
   "sources": [
     "CISA",
@@ -27,25 +27,109 @@
   ],
   "items": [
     {
+      "source": "HACKER NEWS",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "summary": "8 points · 0 comments",
+      "published": "2026-11-29T18:35:02+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Long-Time Slashdot Reader Open Sources 'QuakeC Studio' IDE with Quick Edit-and-Play Loop",
+      "url": "https://games.slashdot.org/story/26/11/29/0526245/long-time-slashdot-reader-open-sources-quakec-studio-ide-with-quick-edit-and-play-loop?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "In 1996 John Carmack developed QuakeC, a compiled language for programming Quake. 30 years later Arlo (Slashdot reader #1,223) stopped by with an early Christmas present: I've been building QuakeC Studio, a free, open-source IDE for QuakeC. It runs on macOS, Windows and Linux. The main idea is a fast edit-and-play loop. You edit your QC, press Play, and the change shows up in the running game in about a second. You don't need to restart or reload a map. What's in it: - Its own QuakeC compiler, c",
+      "published": "2026-11-29T18:15:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "summary": "61 points · 23 comments",
+      "published": "2026-11-29T17:26:09+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "summary": "110 points · 44 comments",
+      "published": "2026-11-29T17:12:02+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "summary": "99 points · 24 comments",
+      "published": "2026-11-29T17:02:54+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "url": "https://bbenchoff.com/pages/Salesforce.html",
+      "summary": "38 points · 14 comments",
+      "published": "2026-11-29T16:32:52+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "summary": "131 points · 30 comments",
+      "published": "2026-11-29T16:24:27+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "A portable SCTP userland stack",
+      "url": "https://github.com/sctplab/usrsctp",
+      "summary": "24 points · 13 comments",
+      "published": "2026-11-29T15:51:41+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "published": "2026-11-29T15:16:42+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "As AI Solves More Math Problems, Experts Wonder if AI Labs are Sitting on Cryptography-Related Findings",
+      "url": "https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Scott Aaronson is a theoretical computer scientist at the University of Texas at Austin, cited in numerous Slashdot stories over the years. Wednesday Aaronson posted on his blog: It's now obvious that we'll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we'd previously only glimpsed through fog... All through last night, as OpenAI and Anthropic uploaded more files to their GitHub repositories — because that's what ",
+      "published": "2026-11-29T14:30:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+      "published": "2026-11-29T14:20:29+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "summary": "237 points · 75 comments",
+      "published": "2026-11-29T13:02:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "summary": "147 points · 57 comments",
+      "published": "2026-11-29T12:51:39+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "summary": "502 points · 251 comments",
+      "published": "2026-11-29T10:46:31+00:00"
+    },
+    {
       "source": "SLASHDOT",
       "title": "Six Drones 'Swarmed' a US Army Base In the UK On November 13",
       "url": "https://news.slashdot.org/story/26/11/29/0418237/six-drones-swarmed-a-us-army-base-in-the-uk-on-november-13?utm_source=atom1.0mainlinkanon&utm_medium=feed",
       "summary": "The Washington Post reports: The U.S. military repelled drones that approached a British air base used by U.S. fighter jets earlier this month, part of a wave of threats at military installations, U.S. officials said Saturday. The drones were deflected by U.S. electronic jamming mechanisms and other defenses at RAF Lakenheath in eastern England, officials said. The drones were not recovered, however, complicating efforts to determine who was responsible for the incursion and whether they posed a",
       "published": "2026-11-29T10:45:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-      "summary": "56 points · 20 comments",
-      "published": "2026-11-29T08:41:43+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Get a Cable Modem Go to Jail",
-      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "summary": "9 points · 2 comments",
-      "published": "2026-11-29T08:37:49+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -58,15 +142,8 @@
       "source": "HACKER NEWS",
       "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
       "url": "https://arxiv.org/abs/2609.37693",
-      "summary": "78 points · 25 comments",
+      "summary": "195 points · 57 comments",
       "published": "2026-11-29T06:58:25+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-      "summary": "56 points · 20 comments",
-      "published": "2026-11-29T05:43:28+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -79,15 +156,8 @@
       "source": "HACKER NEWS",
       "title": "Attention Kmart shoppers – music played over the store PA",
       "url": "https://www.attentionshoppers.net/",
-      "summary": "312 points · 79 comments",
+      "summary": "448 points · 132 comments",
       "published": "2026-11-29T02:24:23+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "summary": "136 points · 50 comments",
-      "published": "2026-11-29T01:14:32+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -98,31 +168,10 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "summary": "333 points · 144 comments",
-      "published": "2026-11-28T22:12:15+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "The importance of understanding what the fuck is going on",
-      "url": "https://blog.jsbarretto.com/post/understanding",
-      "summary": "412 points · 281 comments",
-      "published": "2026-11-28T21:41:36+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
       "title": "Show HN: I made a tiny live replica of SFO",
       "url": "https://tinysfo.com/",
-      "summary": "478 points · 141 comments",
+      "summary": "556 points · 170 comments",
       "published": "2026-11-28T20:19:37+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "summary": "444 points · 241 comments",
-      "published": "2026-11-28T20:07:37+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -132,18 +181,18 @@
       "published": "2026-11-28T19:45:00+00:00"
     },
     {
+      "source": "HACKER NEWS",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "summary": "114 points · 78 comments",
+      "published": "2026-11-28T18:57:47+00:00"
+    },
+    {
       "source": "OSINT",
       "title": "College Board confirms data breach after unauthorized password changes",
       "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
       "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
       "published": "2026-11-28T17:45:59+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Computer Disease (2020)",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "summary": "240 points · 96 comments",
-      "published": "2026-11-28T17:12:25+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -153,13 +202,6 @@
       "published": "2026-11-28T16:00:00+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "summary": "851 points · 347 comments",
-      "published": "2026-11-28T15:55:54+00:00"
-    },
-    {
       "source": "OSINT",
       "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
       "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
@@ -167,18 +209,18 @@
       "published": "2026-11-28T15:32:49+00:00"
     },
     {
+      "source": "HACKER NEWS",
+      "title": "An exhaustive review of design tool hover areas",
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "summary": "113 points · 11 comments",
+      "published": "2026-11-28T14:49:00+00:00"
+    },
+    {
       "source": "SLASHDOT",
       "title": "Google Will Soon Share Android Developers' Addresses Publicly",
       "url": "https://yro.slashdot.org/story/26/11/28/0629213/google-will-soon-share-android-developers-addresses-publicly?utm_source=atom1.0mainlinkanon&utm_medium=feed",
       "summary": "\"Starting on March 1, 2027, Google will display Android developers' phone numbers and addresses with their apps,\" reports Engadget, \"and users everywhere will be able to see them.\" As The Elec has reported, this decision has been met with criticism, specifically from smaller developers who operate out of their homes... [Google] says they have to classify themselves as a trader if they intend to earn money from their apps in any way on a regular basis, and if they already have a consistent freque",
       "published": "2026-11-28T12:15:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "summary": "1343 points · 500 comments",
-      "published": "2026-11-28T11:51:27+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -209,13 +251,6 @@
       "published": "2026-11-28T00:25:00+00:00"
     },
     {
-      "source": "SLASHDOT",
-      "title": "Mozilla Thanks Users For New Features in Firefox 161: Site-Specific VPN and Keyboard Shortcuts",
-      "url": "https://news.slashdot.org/story/26/11/27/2025251/mozilla-thanks-users-for-new-features-in-firefox-161-site-specific-vpn-and-keyboard-shortcuts?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "Firefox 161 (released Tuesday) promises \"A better Firefox, thanks to you. All of these improvements began with a community request.\" In a Thanksgiving-themed message, they wrote \"Here's to the passionate people who keep us moving forward.\" Choose which sites always open with VPN. Our free built-in VPN just got one of its most requested upgrades. Pick sites where the VPN always turns on, and sites where it stays off because they work better without it. Bonus: VPN data is unlimited through January",
-      "published": "2026-11-27T20:34:00+00:00"
-    },
-    {
       "source": "OSINT",
       "title": "pCloud confirms password manager hack after suspicious login alerts",
       "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
@@ -244,13 +279,6 @@
       "published": "2026-11-27T16:36:11+00:00"
     },
     {
-      "source": "SLASHDOT",
-      "title": "Nvidia Seeded Pirated Books and Shared Them With Adobe, Authors Allege",
-      "url": "https://yro.slashdot.org/story/26/11/26/0449255/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "An anonymous reader quotes a report from TorrentFreak: Several book authors have filed (PDF) an amended complaint accusing Nvidia of seeding pirated books via BitTorrent, after downloading them from shadow libraries including Anna's Archive and LibGen. [...] These tools can download files via BitTorrent, and the authors and Nvidia both agree that whether they also upload data to others depends on the settings used. According to the authors, Nvidia didn't prevent seeding altogether. \"When Nvidia ",
-      "published": "2026-11-27T16:00:00+00:00"
-    },
-    {
       "source": "OSINT",
       "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
       "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
@@ -270,6 +298,13 @@
       "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
       "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
       "published": "2026-11-27T14:22:06+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Marmot, an Alternative Go Compiler",
+      "url": "https://marmot.gaurav.zip/",
+      "summary": "30 points · 3 comments",
+      "published": "2026-11-27T12:18:04+00:00"
     },
     {
       "source": "CISA",
@@ -293,6 +328,13 @@
       "published": "2026-11-27T11:18:36+00:00"
     },
     {
+      "source": "HACKER NEWS",
+      "title": "The Math Behind Counter-Strike Surfing",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "summary": "156 points · 23 comments",
+      "published": "2026-11-27T10:47:20+00:00"
+    },
+    {
       "source": "OSINT",
       "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
       "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
@@ -308,24 +350,10 @@
     },
     {
       "source": "OSINT",
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-      "summary": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-      "published": "2026-11-27T09:56:36+00:00"
-    },
-    {
-      "source": "OSINT",
       "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
       "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
       "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
       "published": "2026-11-27T09:29:30+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-      "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-      "published": "2026-11-27T09:08:16+00:00"
     },
     {
       "source": "OSINT",
@@ -378,24 +406,10 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "Guitar Hero, but for Hand Bells",
-      "url": "https://dingdonghero.com",
-      "summary": "40 points · 7 comments",
-      "published": "2026-11-25T20:05:04+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Decoding the Sound of Golf Club Tags",
-      "url": "https://ossgolf.com/posts/osstaglab/",
-      "summary": "9 points · 2 comments",
-      "published": "2026-11-25T18:46:54+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Optimizing Rustc's next trait solver",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "summary": "135 points · 11 comments",
-      "published": "2026-11-25T13:23:58+00:00"
+      "title": "Study explains why radiation-triggered failures occur in electronics",
+      "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
+      "summary": "21 points · 3 comments",
+      "published": "2026-11-26T05:14:09+00:00"
     },
     {
       "source": "CISA",
@@ -403,20 +417,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
       "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800A Series Improper Input Validation Vulnerability CVE-2025-41450 Danfoss AK-SM 800A Series Improper Authentication Vulnerability CVE-2026-103406 Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerab",
       "published": "2026-11-25T12:00:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "The Rise of Low Precision Floating Point",
-      "url": "https://arxiv.org/abs/2611.00301",
-      "summary": "41 points · 6 comments",
-      "published": "2026-11-25T00:17:54+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-      "summary": "51 points · 29 comments",
-      "published": "2026-11-24T15:43:52+00:00"
     },
     {
       "source": "CISA",
