@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T01:14:41.596931+00:00",
+  "updated": "2026-11-30T10:28:05.877847+00:00",
   "item_count": 74,
   "sources": [
     "CISA",
@@ -27,52 +27,129 @@
   ],
   "items": [
     {
+      "source": "OSINT",
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+      "published": "2026-11-30T10:10:14+00:00"
+    },
+    {
       "source": "HACKER NEWS",
-      "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
-      "url": "https://ache.one/notes/the-us-lock-of-the-web",
-      "summary": "30 points · 9 comments",
-      "published": "2026-11-29T23:54:57+00:00"
+      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "url": "https://news.ycombinator.com/item?id=50697631",
+      "summary": "78 points · 17 comments",
+      "published": "2026-11-30T09:28:41+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "AWS Launches Quick Docs, Sheets and Slides",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "summary": "23 points · 6 comments",
+      "published": "2026-11-30T09:02:38+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+      "published": "2026-11-30T08:53:56+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
+      "published": "2026-11-30T08:51:11+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "How North Korea Built the World's Best Army of Hackers",
+      "url": "https://it.slashdot.org/story/26/11/30/0757227/how-north-korea-built-the-worlds-best-army-of-hackers?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "\"It's one of the poorest and most secretive countries on Earth, where most people have no access to the outside world,\" writes CNN. \"Even the elite few with phones or computers are limited to a censored intranet, and watching foreign TV shows or movies is a crime.\" \"So how did North Korea become the world's most formidable hacking force?\" Last month it executed its biggest heist, according to US officials, stealing $6 billion worth of cryptocurrency from Binance, the world's largest crypto excha",
+      "published": "2026-11-30T08:45:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
+      "published": "2026-11-30T05:46:07+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "America's Demand for EVs Increases, as Dealerships Run Low on EV Models",
+      "url": "https://tech.slashdot.org/story/26/11/30/0312228/americas-demand-for-evs-increases-as-dealerships-run-low-on-ev-models?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "\"The American electric vehicle market is regaining momentum, after federal purchase incentives expired in September last year,\" reports Bloomberg. (Alternate URL here.) \"U.S. consumers bought 83,300 new electric cars and trucks in October, an 11% increase over October 2025 and the first such uptick of the year.\" ( Autoblog argues that \"With the ongoing U.S.-Iran conflict driving fuel prices higher, more buyers are showing interest in electrified vehicles, partly due to their fuel-saving benefits",
+      "published": "2026-11-30T05:00:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Emulator for Symbolics XL-1200 Lisp machine",
+      "url": "https://unya.github.io/xl1200-emu/",
+      "summary": "41 points · 4 comments",
+      "published": "2026-11-30T04:17:15+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "summary": "246 points · 110 comments",
+      "published": "2026-11-30T03:49:48+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Nvidia CEO Jensen Huang Faces New Criticism from US Congressmen",
+      "url": "https://news.slashdot.org/story/26/11/30/022228/nvidia-ceo-jensen-huang-faces-new-criticism-from-us-congressmen?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Nvidia CEO Jensen Huang \"is scheduled to appear for closed-door transcribed interviews with three House committees on Tuesday,\" reports PBS, after which \"On Thursday, he is scheduled to testify in a public hearing at the Senate Banking Committee...\" And there's several unanswered questions: Connecticut Rep. Jim Himes, who will become chairman of the House Intelligence Committee when Democrats take control in January, said he wants to ask Jensen Huang what information he gave to Alice Huang, to f",
+      "published": "2026-11-30T02:04:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "summary": "83 points · 31 comments",
+      "published": "2026-11-30T01:40:11+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "summary": "245 points · 217 comments",
+      "published": "2026-11-29T23:42:42+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "Claude and I found a dwarf planet candidate",
       "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "summary": "70 points · 40 comments",
+      "summary": "376 points · 149 comments",
       "published": "2026-11-29T23:39:37+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "Cyanobacterium can adapt to simulated Martian conditions",
       "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-      "summary": "34 points · 3 comments",
+      "summary": "101 points · 32 comments",
       "published": "2026-11-29T23:36:54+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "Self-hosted software development factory",
       "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-      "summary": "29 points · 16 comments",
+      "summary": "191 points · 87 comments",
       "published": "2026-11-29T23:36:19+00:00"
     },
     {
       "source": "HACKER NEWS",
-      "title": "Post-Quantum Encryption Adoption",
+      "title": "Post-quantum encryption adoption",
       "url": "https://radar.cloudflare.com/post-quantum",
-      "summary": "37 points · 4 comments",
+      "summary": "284 points · 133 comments",
       "published": "2026-11-29T23:31:48+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
-      "url": "https://github.com/oxydizer/rediwm",
-      "summary": "24 points · 7 comments",
-      "published": "2026-11-29T23:12:16+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "Banned from Google?",
       "url": "https://bannedfromgoogle.com/",
-      "summary": "204 points · 94 comments",
+      "summary": "589 points · 302 comments",
       "published": "2026-11-29T23:02:27+00:00"
     },
     {
@@ -83,27 +160,6 @@
       "published": "2026-11-29T22:00:00+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "The End of Robot Learning and the Last Research Agenda",
-      "url": "https://vedder.io/misc/end_of_robot_learning.html",
-      "summary": "34 points · 18 comments",
-      "published": "2026-11-29T21:48:10+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "summary": "158 points · 88 comments",
-      "published": "2026-11-29T19:54:02+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Why I can't sell you a €1 email inbox",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "summary": "656 points · 314 comments",
-      "published": "2026-11-29T18:35:02+00:00"
-    },
-    {
       "source": "SLASHDOT",
       "title": "Long-Time Slashdot Reader Open Sources 'QuakeC Studio' IDE with Quick Edit-and-Play Loop",
       "url": "https://games.slashdot.org/story/26/11/29/0526245/long-time-slashdot-reader-open-sources-quakec-studio-ide-with-quick-edit-and-play-loop?utm_source=atom1.0mainlinkanon&utm_medium=feed",
@@ -112,37 +168,23 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "Underrated reasons to be thankful VI",
-      "url": "https://dynomight.net/thanks-6/",
-      "summary": "134 points · 42 comments",
-      "published": "2026-11-29T18:03:47+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Microplastics in household dust",
-      "url": "https://idw-online.de/en/news881452",
-      "summary": "132 points · 148 comments",
-      "published": "2026-11-29T17:48:42+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
       "title": "Nearly 2B credentials exposed in a publicly accessible database",
       "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "summary": "187 points · 92 comments",
+      "summary": "246 points · 134 comments",
       "published": "2026-11-29T17:26:09+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
       "url": "https://arxiv.org/abs/2611.27425",
-      "summary": "188 points · 68 comments",
+      "summary": "234 points · 73 comments",
       "published": "2026-11-29T17:12:02+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "If you want failover to work well, use it often",
       "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "summary": "286 points · 74 comments",
+      "summary": "418 points · 105 comments",
       "published": "2026-11-29T17:02:54+00:00"
     },
     {
@@ -165,13 +207,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
       "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
       "published": "2026-11-29T14:20:29+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "summary": "593 points · 294 comments",
-      "published": "2026-11-29T10:46:31+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -230,18 +265,11 @@
       "published": "2026-11-28T15:32:49+00:00"
     },
     {
-      "source": "SLASHDOT",
-      "title": "Google Will Soon Share Android Developers' Addresses Publicly",
-      "url": "https://yro.slashdot.org/story/26/11/28/0629213/google-will-soon-share-android-developers-addresses-publicly?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "\"Starting on March 1, 2027, Google will display Android developers' phone numbers and addresses with their apps,\" reports Engadget, \"and users everywhere will be able to see them.\" As The Elec has reported, this decision has been met with criticism, specifically from smaller developers who operate out of their homes... [Google] says they have to classify themselves as a trader if they intend to earn money from their apps in any way on a regular basis, and if they already have a consistent freque",
-      "published": "2026-11-28T12:15:00+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "GTA VI: Console Shortages, Performance Showdowns, $1B More Sales, and Some Tech Issues",
-      "url": "https://games.slashdot.org/story/26/11/28/0445221/gta-vi-console-shortages-performance-showdowns-1b-more-sales-and-some-tech-issues?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "Grand Theft Auto VI \"has caused a worldwide shortage of gaming consoles,\" reports the Washington Post, with the game only playable on the most recent generation of Microsoft's Xbox (Series X or S) or on PlayStation 5: In the United States, Sony's higher-end PlayStation 5 Pro was intermittently sold out even before the release, with major retailers out of stock at its $900 retail price and resellers asking as much as $1,900. In Germany, stores such as MediaMarkt and Saturn are sold out of PS5 mod",
-      "published": "2026-11-28T08:30:00+00:00"
+      "source": "HACKER NEWS",
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "summary": "101 points · 24 comments",
+      "published": "2026-11-28T09:42:09+00:00"
     },
     {
       "source": "OSINT",
@@ -251,18 +279,25 @@
       "published": "2026-11-28T08:08:11+00:00"
     },
     {
-      "source": "SLASHDOT",
-      "title": "Will AI Bots Ever Catch on for Online Shopping?",
-      "url": "https://tech.slashdot.org/story/26/11/28/024225/will-ai-bots-ever-catch-on-for-online-shopping?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "\"If you currently use an AI agent that signs in to your account with your credentials, it may no longer be able to connect,\" American Express told its customers today (according to Slashdot reader Smonster). And ahile Walmart's site welcomes AI agents, there's blocks or limitations on them from Amazon, eBay, Kohl's and United Airlines, CNBC reports. And other sites \"have added provisions to their terms of service spelling out that they're not liable if users' AI-driven purchases go wrong...\" The",
-      "published": "2026-11-28T04:45:00+00:00"
+      "source": "HACKER NEWS",
+      "title": "So, how fast is numerical computation in Lean?",
+      "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
+      "summary": "23 points · 1 comments",
+      "published": "2026-11-28T07:28:36+00:00"
     },
     {
       "source": "HACKER NEWS",
-      "title": "So, I rewrote my game in C3",
-      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
-      "summary": "35 points · 2 comments",
-      "published": "2026-11-27T20:29:30+00:00"
+      "title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+      "summary": "24 points · 5 comments",
+      "published": "2026-11-28T01:08:30+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "url": "https://hyperties.org/machine/games/zork/",
+      "summary": "50 points · 3 comments",
+      "published": "2026-11-28T00:25:06+00:00"
     },
     {
       "source": "OSINT",
@@ -329,24 +364,10 @@
     },
     {
       "source": "OSINT",
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-      "published": "2026-11-27T11:18:36+00:00"
-    },
-    {
-      "source": "OSINT",
       "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
       "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
       "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
       "published": "2026-11-27T10:32:18+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-      "published": "2026-11-27T10:10:15+00:00"
     },
     {
       "source": "OSINT",
@@ -391,20 +412,6 @@
       "published": "2026-11-26T10:57:55+00:00"
     },
     {
-      "source": "OSINT",
-      "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-      "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-      "summary": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. \"While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a",
-      "published": "2026-11-26T10:57:25+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-      "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states",
-      "published": "2026-11-26T07:02:34+00:00"
-    },
-    {
       "source": "CISA",
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
@@ -431,13 +438,6 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges. The following versions of Danfoss AK-SM 8xxA Series are affected: AK-SM8xxA CVSS Vendor Equipment v3 9.8 Danfoss AK-SM8xxA 1 Vulnerability Stack-based Buffer Overflow Background Critical Infrastructure Sectors: Commercial Facilities Countries/Areas Deployed: Worldwide Company Headquarters Location: Denmark Vulnerabilities CVE-2026-129713 A stack-based buffe",
       "published": "2026-11-24T12:00:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Mass Destruction of Weapons",
-      "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
-      "summary": "14 points · 8 comments",
-      "published": "2026-11-23T19:17:04+00:00"
     },
     {
       "source": "CISA",
