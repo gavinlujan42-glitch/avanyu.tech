@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T23:36:19.032282+00:00",
+  "updated": "2026-12-01T12:07:12.851952+00:00",
   "item_count": 74,
   "sources": [
     "CISA",
@@ -28,6 +28,174 @@
   "items": [
     {
       "source": "OSINT",
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+      "published": "2026-12-01T11:56:28+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Baggins End",
+      "url": "https://www.bagginsend.net/",
+      "summary": "3 points · 1 comments",
+      "published": "2026-12-01T11:48:09+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+      "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market. Hiring more",
+      "published": "2026-12-01T11:33:30+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "summary": "10 points · 2 comments",
+      "published": "2026-12-01T11:29:50+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "summary": "5 points · 0 comments",
+      "published": "2026-12-01T11:00:09+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Perplexity Hit With Class Action Lawsuit Over Comet Browser's Privacy Lapse",
+      "url": "https://yro.slashdot.org/story/26/12/01/0657240/perplexity-hit-with-class-action-lawsuit-over-comet-browsers-privacy-lapse?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Perplexity is facing a class action lawsuit in California federal court alleging that its Comet AI browser transmits full URLs of every website users visit to the company's servers, even when its Browsing History Access Setting is disabled and the AI assistant is never opened. The plaintiffs are seeking changes to the browser to prevent further alleged privacy violations. Engadget reports: While a full-string URL might seem harmless, it can sometimes contain sensitive information like a user's s",
+      "published": "2026-12-01T11:00:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+      "published": "2026-12-01T10:47:28+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested setup, that code ran as root inside",
+      "published": "2026-12-01T10:23:27+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and",
+      "published": "2026-12-01T09:37:01+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "summary": "236 points · 87 comments",
+      "published": "2026-12-01T08:51:47+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "summary": "148 points · 70 comments",
+      "published": "2026-12-01T08:46:34+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
+      "published": "2026-12-01T07:38:25+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "US Forest Service Publishes Supposed Sightings of Bigfoot over 62 Years",
+      "url": "https://entertainment.slashdot.org/story/26/12/01/0220220/us-forest-service-publishes-supposed-sightings-of-bigfoot-over-62-years?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "The U.S. Forest Service has quietly released three documents detailing alleged Bigfoot sightings spanning 62 years, publishing them in its Freedom of Information Act Reading Room under \"Frequently requested records.\" The documents include a 1941 encounter in Montana (PDF), a 1982 Forest Service investigation (PDF) of mysterious tracks in the Umatilla National Forest and a 2003 newspaper article (PDF) about tracks in Montana. \"It's not clear why the U.S. Forest Service released the documents now,",
+      "published": "2026-12-01T07:00:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
+      "published": "2026-12-01T07:00:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
+      "published": "2026-12-01T06:26:48+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
+      "published": "2026-12-01T06:20:22+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
+      "published": "2026-12-01T05:27:31+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
+      "published": "2026-12-01T05:10:24+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Anthropic's AI Finds Crack In Quantum-Proof Encryption Standards",
+      "url": "https://it.slashdot.org/story/26/12/01/024228/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "\"Anthropic has announced the discovery of a quantum algorithm that would be capable of cracking the ML-KEM and ML-DSA post-quantum cryptography schemes that are currently in use,\" writes Slashdot reader GameboyRMH, citing a report from The Guardian. \"Don't worry, though, your data is still safe for now, since no quantum computer that would be capable of running this crack is anywhere close to being feasible with today's technology. What it means is that these post-quantum schemes don't look very",
+      "published": "2026-12-01T03:30:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "summary": "191 points · 42 comments",
+      "published": "2026-12-01T03:08:58+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
+      "published": "2026-12-01T02:29:47+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "summary": "195 points · 111 comments",
+      "published": "2026-12-01T00:50:51+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "url": "https://adventofpuzzles.io/",
+      "summary": "264 points · 61 comments",
+      "published": "2026-12-01T00:01:11+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "China Curbs Some Humanoid Robot Exports Over Security Concerns",
+      "url": "https://hardware.slashdot.org/story/26/11/30/2240222/china-curbs-some-humanoid-robot-exports-over-security-concerns?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Citing national security concerns, China is imposing export controls on certain advanced legged robots, including humanoids and robotic dogs, as well as related components and software. The restrictions will take effect on December 29. Bloomberg reports: Under the new rules, Beijing will restrict exports of items that can be used for military purposes, including reconnaissance and explosive ordnance disposal, and those that have dual-use characteristics, the Ministry of Commerce said in a statem",
+      "published": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "source": "OSINT",
       "title": "New Google Authenticator update locks iOS 27 users out of accounts",
       "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
       "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
@@ -37,7 +205,7 @@
       "source": "HACKER NEWS",
       "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
       "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-      "summary": "59 points · 13 comments",
+      "summary": "279 points · 140 comments",
       "published": "2026-11-30T23:00:42+00:00"
     },
     {
@@ -49,24 +217,24 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-      "url": "https://cirg.org/statements/1/?dedupe",
-      "summary": "119 points · 46 comments",
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "summary": "475 points · 323 comments",
+      "published": "2026-11-30T22:58:26+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "summary": "693 points · 346 comments",
       "published": "2026-11-30T22:55:32+00:00"
     },
     {
       "source": "HACKER NEWS",
-      "title": "Opus 5.5 is the most condescending model",
-      "url": "https://micjm.com/blog/opus-5.5-most-condescending/",
-      "summary": "11 points · 3 comments",
-      "published": "2026-11-30T22:54:47+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "ItaliaCiv",
-      "url": "https://italiaciv.it/",
-      "summary": "18 points · 0 comments",
-      "published": "2026-11-30T22:18:48+00:00"
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com/",
+      "summary": "199 points · 81 comments",
+      "published": "2026-11-30T22:27:19+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -74,13 +242,6 @@
       "url": "https://it.slashdot.org/story/26/11/30/2042257/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts?utm_source=atom1.0mainlinkanon&utm_medium=feed",
       "summary": "An anonymous reader quotes a report from Ars Technica: Noah Dunnagan, an engineer at agentic coding startup Railway, posted over the weekend that his Google account had been disabled. The automated notice said the account appeared to have been used to violate Google policies and was created by a bot. Dunnagan speculated that the ban stemmed from his usage of Google's Antigravity agentic coding tool. After his X post was widely shared, Google sprang into action and restored access to his account ",
       "published": "2026-11-30T22:00:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Writing a paper is no longer a signal",
-      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-      "summary": "104 points · 101 comments",
-      "published": "2026-11-30T21:27:13+00:00"
     },
     {
       "source": "OSINT",
@@ -93,7 +254,7 @@
       "source": "HACKER NEWS",
       "title": "Usb2shell: Root on Linux from a USB Plug-In",
       "url": "https://usb2shell.com/",
-      "summary": "69 points · 17 comments",
+      "summary": "293 points · 128 comments",
       "published": "2026-11-30T21:26:04+00:00"
     },
     {
@@ -102,13 +263,6 @@
       "url": "https://tech.slashdot.org/story/26/11/30/2028244/wine-1123-introduces-arm64-macos-support-improves-x86-emulation?utm_source=atom1.0mainlinkanon&utm_medium=feed",
       "summary": "The Wine development team has released Wine 11.23, introducing native ARM64 macOS support and expanding AVX instruction support to 32-bit x86 emulation on ARM64 processors. The update also includes version 2.2 of the vkd3d library, which translates Direct3D 12 calls into Vulkan. VideoCardz.com reports: The development team has resolved several gaming-related issues. These include startup crashes, rendering problems and compatibility issues affecting both older and newer Windows games, [including",
       "published": "2026-11-30T21:00:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Behringer shuts down its German development center after 37 Years",
-      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
-      "summary": "193 points · 104 comments",
-      "published": "2026-11-30T20:35:08+00:00"
     },
     {
       "source": "OSINT",
@@ -128,15 +282,8 @@
       "source": "HACKER NEWS",
       "title": "CrowdGPT – A Collaboratively Trained AI",
       "url": "https://www.crowdgpt.net/",
-      "summary": "241 points · 91 comments",
+      "summary": "494 points · 193 comments",
       "published": "2026-11-30T19:48:01+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-      "url": "https://devicedaw.github.io/",
-      "summary": "65 points · 22 comments",
-      "published": "2026-11-30T19:18:14+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -144,20 +291,6 @@
       "url": "https://yro.slashdot.org/story/26/11/30/1756231/openai-says-apple-is-trying-to-crush-its-hardware-ambitions?utm_source=atom1.0mainlinkanon&utm_medium=feed",
       "summary": "OpenAI has filed a lawsuit against Apple in California, accusing the iPhone maker of stealing trade secrets and \"coercing and threatening\" hardware suppliers in an effort to \"compete unfairly by any means available.\" The lawsuit follows Apple's acquisition-related legal action in July accusing former employees, including OpenAI's chief hardware officer Tang Tan, of sharing confidential product development and supply chain information. The Financial Times reports: The AI company is preparing to l",
       "published": "2026-11-30T19:00:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "summary": "100 points · 137 comments",
-      "published": "2026-11-30T18:49:06+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "A 5090 has more transistors than existed on the planet in 1972",
-      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-      "summary": "292 points · 135 comments",
-      "published": "2026-11-30T18:28:15+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -209,27 +342,6 @@
       "published": "2026-11-30T16:02:56+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "summary": "133 points · 53 comments",
-      "published": "2026-11-30T15:52:05+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "summary": "486 points · 665 comments",
-      "published": "2026-11-30T15:41:36+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
-      "published": "2026-11-30T15:16:38+00:00"
-    },
-    {
       "source": "OSINT",
       "title": "AI agents can cut security corners—and you wouldn’t even notice",
       "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
@@ -240,7 +352,7 @@
       "source": "HACKER NEWS",
       "title": "We Must Pace the Frontier, Part 2",
       "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "summary": "323 points · 609 comments",
+      "summary": "523 points · 1051 comments",
       "published": "2026-11-30T13:35:52+00:00"
     },
     {
@@ -251,46 +363,11 @@
       "published": "2026-11-30T13:08:08+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev/",
-      "summary": "465 points · 149 comments",
-      "published": "2026-11-30T13:00:19+00:00"
-    },
-    {
       "source": "OSINT",
       "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
       "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
       "published": "2026-11-30T12:39:54+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "Amazon Unveils AI-powered Word Processing and Spreadsheet Apps to Challenge Microsoft",
-      "url": "https://tech.slashdot.org/story/26/11/30/095239/amazon-unveils-ai-powered-word-processing-and-spreadsheet-apps-to-challenge-microsoft?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "Right before Las Vegas's AWS re:Invent conference, Amazon's cloud unit \"showed off a set of applications to go up against Microsoft's vaunted Word, Excel and PowerPoint,\" reports CNBC. Microsoft's cloud unit Azure now brings in 72% of the revenue of Amazon's AWS unit, (up from just 58% two years ago) they point out — so now Amazon \"is rolling out alternatives to Microsoft's best-known programs\" that might also compete with Google Docs, Sheets and Slides: Amazon began work on the Quick Docs word ",
-      "published": "2026-11-30T12:34:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "summary": "762 points · 381 comments",
-      "published": "2026-11-30T12:24:47+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
-      "published": "2026-11-30T12:23:02+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
-      "published": "2026-11-30T12:04:14+00:00"
     },
     {
       "source": "CISA",
@@ -315,101 +392,31 @@
     },
     {
       "source": "OSINT",
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
-      "published": "2026-11-30T10:43:14+00:00"
-    },
-    {
-      "source": "OSINT",
       "title": "RuneScape dev discloses breach, warns players to change passwords",
       "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
       "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
       "published": "2026-11-30T10:10:14+00:00"
     },
     {
-      "source": "OSINT",
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-      "published": "2026-11-30T08:53:56+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
-      "published": "2026-11-30T08:51:11+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "How North Korea Built the World's Best Army of Hackers",
-      "url": "https://it.slashdot.org/story/26/11/30/0757227/how-north-korea-built-the-worlds-best-army-of-hackers?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "\"It's one of the poorest and most secretive countries on Earth, where most people have no access to the outside world,\" writes CNN. \"Even the elite few with phones or computers are limited to a censored intranet, and watching foreign TV shows or movies is a crime.\" \"So how did North Korea become the world's most formidable hacking force?\" Last month it executed its biggest heist, according to US officials, stealing $6 billion worth of cryptocurrency from Binance, the world's largest crypto excha",
-      "published": "2026-11-30T08:45:00+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
-      "published": "2026-11-30T05:46:07+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "America's Demand for EVs Increases, as Dealerships Run Low on EV Models",
-      "url": "https://tech.slashdot.org/story/26/11/30/0312228/americas-demand-for-evs-increases-as-dealerships-run-low-on-ev-models?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "\"The American electric vehicle market is regaining momentum, after federal purchase incentives expired in September last year,\" reports Bloomberg. (Alternate URL here.) \"U.S. consumers bought 83,300 new electric cars and trucks in October, an 11% increase over October 2025 and the first such uptick of the year.\" ( Autoblog argues that \"With the ongoing U.S.-Iran conflict driving fuel prices higher, more buyers are showing interest in electrified vehicles, partly due to their fuel-saving benefits",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "Nvidia CEO Jensen Huang Faces New Criticism from US Congressmen",
-      "url": "https://news.slashdot.org/story/26/11/30/022228/nvidia-ceo-jensen-huang-faces-new-criticism-from-us-congressmen?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "Nvidia CEO Jensen Huang \"is scheduled to appear for closed-door transcribed interviews with three House committees on Tuesday,\" reports PBS, after which \"On Thursday, he is scheduled to testify in a public hearing at the Senate Banking Committee...\" And there's several unanswered questions: Connecticut Rep. Jim Himes, who will become chairman of the House Intelligence Committee when Democrats take control in January, said he wants to ask Jensen Huang what information he gave to Alice Huang, to f",
-      "published": "2026-11-30T02:04:00+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-      "published": "2026-11-29T15:16:42+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
-      "published": "2026-11-29T14:20:29+00:00"
+      "source": "HACKER NEWS",
+      "title": "The Exponential Rise of Agent Instruction Files",
+      "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
+      "summary": "16 points · 2 comments",
+      "published": "2026-11-29T14:10:50+00:00"
     },
     {
       "source": "HACKER NEWS",
-      "title": "Rail Cube in Prolog",
-      "url": "https://chen.cat/prolog/railcube/",
-      "summary": "18 points · 0 comments",
-      "published": "2026-11-29T10:33:13+00:00"
+      "title": "Chez Scheme from a Clojurian Perspective",
+      "url": "https://get-aksh.com/blog/chez-from-a-clojurian-perspective",
+      "summary": "22 points · 27 comments",
+      "published": "2026-11-29T04:30:22+00:00"
     },
     {
       "source": "HACKER NEWS",
-      "title": "iOS on iPod Nano",
-      "url": "https://github.com/nfzerox/iOSOniPodNano",
-      "summary": "138 points · 48 comments",
-      "published": "2026-11-28T14:54:24+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
-      "published": "2026-11-28T08:08:11+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
-      "published": "2026-11-27T16:36:11+00:00"
+      "title": "'Big fat lady' hawk who ate too many chickens to fly soars free once again",
+      "url": "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
+      "summary": "14 points · 2 comments",
+      "published": "2026-11-28T18:17:16+00:00"
     },
     {
       "source": "CISA",
@@ -417,13 +424,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability CVE-2026-136716 Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterpri",
       "published": "2026-11-27T12:00:00+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
-      "published": "2026-11-27T11:49:34+00:00"
     },
     {
       "source": "CISA",
