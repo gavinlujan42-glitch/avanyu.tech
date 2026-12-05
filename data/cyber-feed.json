@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:29:02.532302+00:00",
+  "updated": "2026-12-05T16:30:19.143638+00:00",
   "item_count": 74,
   "sources": [
     "CISA",
@@ -28,10 +28,157 @@
   "items": [
     {
       "source": "SLASHDOT",
+      "title": "TSMC Adds $100 Billion To Arizona Chipmaking Buildout",
+      "url": "https://news.slashdot.org/story/26/12/05/008207/tsmc-adds-100-billion-to-arizona-chipmaking-buildout?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Longtime Slashdot reader schwit1 shares a report from CNBC: Taiwan Semiconductor Manufacturing Company announced an additional $100 billion investment at the groundbreaking ceremony on Friday for the fifth factory at its massive campus in Phoenix, Arizona, where it began producing the country's most advanced chips for artificial intelligence in 2024. \"The American workers who are building this engineering marvel will change the entire world,\" President Donald Trump said from the stage Friday. Th",
+      "published": "2026-12-05T16:00:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
+      "url": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
+      "summary": "15 points · 1 comments",
+      "published": "2026-12-05T15:44:25+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "published": "2026-12-05T15:05:15+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+      "summary": "41 points · 0 comments",
+      "published": "2026-12-05T14:34:08+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "url": "https://rlvrbook.com/",
+      "summary": "6 points · 0 comments",
+      "published": "2026-12-05T14:18:04+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "summary": "[...]",
+      "published": "2026-12-05T14:10:19+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "summary": "99 points · 49 comments",
+      "published": "2026-12-05T14:04:26+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+      "summary": "14 points · 2 comments",
+      "published": "2026-12-05T14:00:02+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Website where an animated cat generates your password",
+      "url": "https://www.catpassword.com",
+      "summary": "96 points · 31 comments",
+      "published": "2026-12-05T13:49:49+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "summary": "104 points · 98 comments",
+      "published": "2026-12-05T13:19:55+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "summary": "40 points · 19 comments",
+      "published": "2026-12-05T13:06:08+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "summary": "201 points · 87 comments",
+      "published": "2026-12-05T12:51:07+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "url": "https://github.com/microtun/microtun-boot",
+      "summary": "34 points · 11 comments",
+      "published": "2026-12-05T12:50:49+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "summary": "56 points · 7 comments",
+      "published": "2026-12-05T12:37:21+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+      "published": "2026-12-05T11:17:01+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+      "published": "2026-12-05T11:16:48+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+      "published": "2026-12-05T11:04:59+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Bitcoin Fell 65% and Nobody Hacked It",
+      "url": "https://it.slashdot.org/story/26/12/05/0514221/bitcoin-fell-65-and-nobody-hacked-it?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Longtime Slashdot reader Ammalgam writes: Nothing was stolen and no exchange failed, yet Bitcoin fell to $41,666 on Friday, roughly 65% below its October 2025 peak, with $3.62 billion in positions liquidated in 24 hours. One analysis argues that the market is not pricing a hack, it is pricing a patch deadline. The trigger was not about Bitcoin at all. On Nov. 30, Anthropic published four papers describing a theoretical quantum attack, found by an unreleased Claude model, on the lattice math unde",
+      "published": "2026-12-05T11:00:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "summary": "723 points · 332 comments",
+      "published": "2026-12-05T10:41:53+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "summary": "410 points · 246 comments",
+      "published": "2026-12-05T08:00:58+00:00"
+    },
+    {
+      "source": "SLASHDOT",
       "title": "GameStop's Game Informer Vault Auction Hits eBay's $100 Million Limit",
       "url": "https://games.slashdot.org/story/26/12/05/0525246/gamestops-game-informer-vault-auction-hits-ebays-100-million-limit?utm_source=atom1.0mainlinkanon&utm_medium=feed",
       "summary": "eBay has pulled the plug on GameStop's auction of more than 14,000 video games and collectibles amassed over Game Informer's 33-year run after bidding reached the platform's $100 million limit. \"We have been vetting the listing and bidders, and have determined to take the listing down due to [a] policy violation,\" a spokesperson for eBay told Bloomberg. Kotaku reports: The company reportedly reached out to GameStop once the bidding had hit a certain dollar threshold to move the collection over t",
       "published": "2026-12-05T07:00:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "summary": "547 points · 247 comments",
+      "published": "2026-12-05T06:44:19+00:00"
     },
     {
       "source": "OSINT",
@@ -49,24 +196,17 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "Pipedream Cybersecurity Incident",
-      "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
-      "summary": "11 points · 2 comments",
-      "published": "2026-12-05T05:43:42+00:00"
+      "title": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "summary": "207 points · 99 comments",
+      "published": "2026-12-05T05:29:40+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
       "url": "https://bspicesim.com/",
-      "summary": "54 points · 16 comments",
+      "summary": "198 points · 70 comments",
       "published": "2026-12-05T04:52:49+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "What broke when I enabled PQC for Git and SSH",
-      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-      "summary": "63 points · 17 comments",
-      "published": "2026-12-05T04:34:53+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -74,27 +214,6 @@
       "url": "https://yro.slashdot.org/story/26/12/04/2340251/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent?utm_source=atom1.0mainlinkanon&utm_medium=feed",
       "summary": "An anonymous reader quotes a report from Ars Technica: Starting January 1, 2027, Californians will have the right to speak to a real, live, actual, embodied, human customer service agent. The request must be met within 15 minutes of requesting a human or it can be scheduled within one business day. The new law, which only applies to large companies -- defined as those that take in at least $500 million in annual revenue -- allows residents of the Golden State to bypass AI-only chatbots. Addition",
       "published": "2026-12-05T03:30:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "summary": "168 points · 89 comments",
-      "published": "2026-12-05T01:56:13+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Tinybrowser: A browser running directly in the browser",
-      "url": "https://tinybrowser.ericc.ch/",
-      "summary": "93 points · 42 comments",
-      "published": "2026-12-05T01:48:41+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "summary": "478 points · 200 comments",
-      "published": "2026-12-05T00:32:42+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -109,20 +228,6 @@
       "url": "https://tech.slashdot.org/story/26/12/04/229201/trumps-ai-rebrand-has-created-a-new-domain-name-gold-rush?utm_source=atom1.0mainlinkanon&utm_medium=feed",
       "summary": "President Trump's decision to rebrand \"artificial intelligence\" (AI) as \"super intelligence\" (SI) has sparked a domain-name gold rush, with registrations of Slovenia's .si domains surging from roughly 200,000 to more than 500,000 since September. In the 50 days following Trump's announcement, more than 500 .si domains changed hands for nearly $2.1 million, including Lambda.si for $100,000. Bloomberg reports: Earlier this year, some so-called domainers began buying .si web addresses from Slovenia",
       "published": "2026-12-04T23:00:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "summary": "225 points · 91 comments",
-      "published": "2026-12-04T22:28:51+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "summary": "162 points · 25 comments",
-      "published": "2026-12-04T22:01:24+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -174,39 +279,11 @@
       "published": "2026-12-04T18:15:00+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-      "summary": "208 points · 124 comments",
-      "published": "2026-12-04T18:12:51+00:00"
-    },
-    {
       "source": "OSINT",
       "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
       "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
       "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
       "published": "2026-12-04T18:09:49+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "summary": "345 points · 195 comments",
-      "published": "2026-12-04T18:03:19+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-      "summary": "241 points · 73 comments",
-      "published": "2026-12-04T17:56:12+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Into which trinitarian heresy hath ye fallen?",
-      "url": "https://blesswrong.com",
-      "summary": "453 points · 339 comments",
-      "published": "2026-12-04T17:48:54+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -221,27 +298,6 @@
       "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
       "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
       "published": "2026-12-04T16:16:11+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "summary": "858 points · 596 comments",
-      "published": "2026-12-04T16:00:11+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
-      "url": "https://slashdot.org/story/26/12/04/1532212/fears-over-openai-missing-revenue-targets-prompt-tech-sell-off?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "An anonymous reader quotes a report from The Guardian: OpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks. The company has struggled to increase its sales since September and is lagging behind targets for the final three months of the year, mostly because of the lackluster debut of its latest model, GPT-6.2, according the Wall Street Journal. OpenAI -- which decided agains",
-      "published": "2026-12-04T16:00:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "url": "https://cleanyour.tv",
-      "summary": "494 points · 169 comments",
-      "published": "2026-12-04T15:44:29+00:00"
     },
     {
       "source": "OSINT",
@@ -293,25 +349,11 @@
       "published": "2026-12-04T11:01:47+00:00"
     },
     {
-      "source": "SLASHDOT",
-      "title": "Amazon Breaks Its Own Record With Largest Launch Contract In History",
-      "url": "https://tech.slashdot.org/story/26/12/03/2310255/amazon-breaks-its-own-record-with-largest-launch-contract-in-history?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "Amazon has signed the largest rocket launch contract in history with Jeff Bezos' Blue Origin, securing 120 New Glenn flights that will deploy more than 5,000 next-generation Amazon Leo broadband satellites. The deal, which could exceed $10 billion, makes Blue Origin Amazon's leading launch provider. Ars Technica reports: The launches are set to begin in 2029, with 50 flights on Blue Origin's existing New Glenn 7x2 rocket and 70 missions on the supercharged, yet-to-fly New Glenn 9x4, with nine bo",
-      "published": "2026-12-04T11:00:00+00:00"
-    },
-    {
       "source": "OSINT",
       "title": "Hackers now exploiting critical Veeam flaws patched in August",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
       "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
       "published": "2026-12-04T10:50:25+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-      "published": "2026-12-04T09:56:39+00:00"
     },
     {
       "source": "OSINT",
@@ -342,13 +384,6 @@
       "published": "2026-12-04T07:26:58+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "summary": "551 points · 379 comments",
-      "published": "2026-12-04T07:24:44+00:00"
-    },
-    {
       "source": "OSINT",
       "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
       "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
@@ -363,48 +398,6 @@
       "published": "2026-12-04T04:19:14+00:00"
     },
     {
-      "source": "OSINT",
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-      "published": "2026-12-04T01:08:48+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-      "published": "2026-12-03T22:14:03+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
-      "published": "2026-12-03T18:23:43+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
-      "published": "2026-12-03T17:45:35+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "The Demise of Deno",
-      "url": "https://kitsonkelly.com/posts/demise-of-deno",
-      "summary": "38 points · 20 comments",
-      "published": "2026-12-03T16:25:15+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "The IceCube Neutrino Observatory",
-      "url": "https://icecube.wisc.edu/science/icecube/",
-      "summary": "4 points · 0 comments",
-      "published": "2026-12-03T14:35:33+00:00"
-    },
-    {
       "source": "CISA",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -412,18 +405,25 @@
       "published": "2026-12-03T12:00:00+00:00"
     },
     {
+      "source": "HACKER NEWS",
+      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+      "url": "https://scene.p10node.org/en",
+      "summary": "46 points · 2 comments",
+      "published": "2026-12-02T19:43:26+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "SSA from Bytecode: Imperative Pearl",
+      "url": "https://bernsteinbear.com/blog/ssa-bytecode/",
+      "summary": "7 points · 0 comments",
+      "published": "2026-12-02T15:40:08+00:00"
+    },
+    {
       "source": "OSINT",
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
       "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions ar",
       "published": "2026-12-02T15:17:48+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
-      "url": "https://nand2mario.github.io/posts/2026/z86/",
-      "summary": "24 points · 2 comments",
-      "published": "2026-12-02T15:01:22+00:00"
     },
     {
       "source": "CISA",
