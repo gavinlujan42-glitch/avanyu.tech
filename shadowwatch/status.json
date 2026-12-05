@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T07:42:19.050885+00:00",
+  "generated_at": "2026-12-05T20:27:34.745063+00:00",
   "source": "GitHub Actions public HTTP/TLS probes",
   "results": [
     {
       "url": "https://avanyu.tech/",
       "status": "down",
       "http_status": null,
-      "latency_ms": 83,
+      "latency_ms": 177,
       "tls_days_remaining": null,
       "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
     },
@@ -14,7 +14,7 @@
       "url": "https://avanyu.tech/shadowwatch/",
       "status": "down",
       "http_status": null,
-      "latency_ms": 82,
+      "latency_ms": 177,
       "tls_days_remaining": null,
       "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
     },
@@ -22,7 +22,7 @@
       "url": "https://avanyu.cloud/",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 147,
+      "latency_ms": 365,
       "tls_days_remaining": 87,
       "error": null
     },
@@ -30,15 +30,15 @@
       "url": "https://ziatec.cloud/",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 546,
-      "tls_days_remaining": 88,
+      "latency_ms": 208,
+      "tls_days_remaining": 87,
       "error": null
     },
     {
       "url": "https://ziawolf.com/",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 171,
+      "latency_ms": 391,
       "tls_days_remaining": 32,
       "error": null
     },
@@ -46,31 +46,31 @@
       "url": "https://gavinlujan.com/",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 180,
-      "tls_days_remaining": 39,
+      "latency_ms": 408,
+      "tls_days_remaining": 38,
       "error": null
     },
     {
       "url": "https://shadowloft.wordpress.com/",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 115,
-      "tls_days_remaining": 58,
+      "latency_ms": 111,
+      "tls_days_remaining": 57,
       "error": null
     },
     {
       "url": "https://gavinlujan.wordpress.com/",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 114,
-      "tls_days_remaining": 58,
+      "latency_ms": 105,
+      "tls_days_remaining": 57,
       "error": null
     },
     {
       "url": "https://gavinlujan42-glitch.github.io/ShadowLoft/",
       "status": "up",
       "http_status": 200,
-      "latency_ms": 140,
+      "latency_ms": 170,
       "tls_days_remaining": 24,
       "error": null
     }
