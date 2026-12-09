@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T00:55:03.219123+00:00",
+  "updated": "2026-12-09T12:32:56.876415+00:00",
   "item_count": 75,
   "sources": [
     "CISA",
@@ -28,24 +28,164 @@
   "items": [
     {
       "source": "OSINT",
+      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+      "published": "2026-12-09T11:56:28+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
+      "published": "2026-12-09T11:30:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+      "published": "2026-12-09T11:26:24+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+      "published": "2026-12-09T11:07:42+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Linux Reaches For the Stars With a New Operating System For Spacecraft",
+      "url": "https://linux.slashdot.org/story/26/12/09/0715229/linux-reaches-for-the-stars-with-a-new-operating-system-for-spacecraft?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "BrianFagioli writes: The Linux Foundation has announced the launch of the Space Grade Linux Foundation, an initiative to develop and maintain an open source, Yocto-based reference distribution for spacecraft and satellites. The project originated at a NASA Goddard Space Flight Center workshop and has attracted participation from more than 30 organizations, including Boeing, Sony, and Wind River. The goal is to reduce duplicated engineering efforts by providing a common software foundation, share",
+      "published": "2026-12-09T11:00:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+      "published": "2026-12-09T11:00:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+      "published": "2026-12-09T10:50:25+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Microsoft fixes boot issues caused by recent Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+      "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+      "published": "2026-12-09T09:44:22+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+      "published": "2026-12-09T09:00:37+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+      "published": "2026-12-09T08:25:38+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "We Are All Playable Characters",
+      "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+      "summary": "25 points · 21 comments",
+      "published": "2026-12-09T08:25:08+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
+      "published": "2026-12-09T07:04:21+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Genetic Quirk Allows Horses To Harness Fart Chemical For Stamina, Study Finds",
+      "url": "https://science.slashdot.org/story/26/12/08/2358244/genetic-quirk-allows-horses-to-harness-fart-chemical-for-stamina-study-finds?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Researchers have discovered that a genetic adaptation allows horses to harness the foul-smelling chemical associated with flatulence to generate energy, potentially explaining some of their remarkable stamina. \"We all have this machinery in terms of the ability to use sulphur to make energy. It's a relic of a long time ago when life on Earth was unicellular and there wasn't a lot of oxygen around, and there was a lot of sulphur,\" said Dr Gianni Castiglione, senior author of the work from Vanderb",
+      "published": "2026-12-09T07:00:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
+      "published": "2026-12-09T06:42:54+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "summary": "84 points · 19 comments",
+      "published": "2026-12-09T06:28:47+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+      "published": "2026-12-09T06:22:36+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+      "published": "2026-12-09T06:22:09+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "summary": "196 points · 86 comments",
+      "published": "2026-12-09T05:08:06+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+      "published": "2026-12-09T04:52:38+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Building a networking switch ASIC chip",
+      "url": "https://essenceia.github.io/projects/expresso/",
+      "summary": "90 points · 8 comments",
+      "published": "2026-12-09T03:59:54+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "summary": "429 points · 125 comments",
+      "published": "2026-12-09T03:30:24+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Car Prices To Tick Up As AI Data Centers Gobble Up Chips Needed By Automakers",
+      "url": "https://tech.slashdot.org/story/26/12/08/239238/car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-by-automakers?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "An anonymous reader quotes a report from Ars Technica: The average cost of a new car will be $300 higher in 2027 because automakers are struggling to compete with tech companies in securing chip supplies, according to the automotive intelligence firm Mobility Global in Wall Street Journal reporting. Although automotive production delays have not yet become the norm due to chip shortages, The Wall Street Journal pointed to Japan's Subaru being forced to temporarily idle its US factory for several",
+      "published": "2026-12-09T03:30:00+00:00"
+    },
+    {
+      "source": "OSINT",
       "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
       "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
       "published": "2026-12-09T00:42:14+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "GameStop Sells Entire $500M Bitcoin Position, Exits at a Loss",
-      "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx",
-      "summary": "47 points · 12 comments",
-      "published": "2026-12-09T00:32:14+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
-      "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
-      "summary": "11 points · 1 comments",
-      "published": "2026-12-09T00:03:49+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -97,25 +237,11 @@
       "published": "2026-12-08T21:00:00+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "After the Lead Detonation in Iowa",
-      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-      "summary": "265 points · 159 comments",
-      "published": "2026-12-08T20:58:32+00:00"
-    },
-    {
       "source": "OSINT",
       "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
       "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
       "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
       "published": "2026-12-08T20:55:48+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "summary": "50 points · 15 comments",
-      "published": "2026-12-08T20:39:37+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -128,7 +254,7 @@
       "source": "HACKER NEWS",
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "summary": "173 points · 55 comments",
+      "summary": "384 points · 153 comments",
       "published": "2026-12-08T19:57:30+00:00"
     },
     {
@@ -156,29 +282,15 @@
       "source": "HACKER NEWS",
       "title": "Vega",
       "url": "https://www.nianticspatial.com/blog/vega",
-      "summary": "255 points · 69 comments",
+      "summary": "437 points · 102 comments",
       "published": "2026-12-08T19:19:10+00:00"
     },
     {
-      "source": "OSINT",
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-      "published": "2026-12-08T19:03:53+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "New macOS malware hides remote access behind virtual display",
-      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-      "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
-      "published": "2026-12-08T18:55:03+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-      "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
-      "published": "2026-12-08T18:41:02+00:00"
+      "source": "HACKER NEWS",
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "summary": "218 points · 466 comments",
+      "published": "2026-12-08T18:25:27+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -189,23 +301,16 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-      "summary": "108 points · 59 comments",
-      "published": "2026-12-08T17:19:39+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
       "title": "Nano Banana 3",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "summary": "805 points · 397 comments",
+      "summary": "1127 points · 521 comments",
       "published": "2026-12-08T17:03:55+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "State of AI, 2026",
       "url": "https://openrouter.ai/state-of-ai/2026",
-      "summary": "287 points · 108 comments",
+      "summary": "502 points · 168 comments",
       "published": "2026-12-08T17:00:16+00:00"
     },
     {
@@ -216,32 +321,11 @@
       "published": "2026-12-08T17:00:00+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "The EU is sneaking Chat Control through the backdoor",
-      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-      "summary": "632 points · 269 comments",
-      "published": "2026-12-08T16:59:41+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-      "published": "2026-12-08T16:41:24+00:00"
-    },
-    {
       "source": "OSINT",
       "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
       "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
       "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
       "published": "2026-12-08T16:41:03+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Life has seven secrets but I can only remember one at a time",
-      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-      "summary": "186 points · 68 comments",
-      "published": "2026-12-08T16:36:12+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -251,24 +335,17 @@
       "published": "2026-12-08T16:00:00+00:00"
     },
     {
-      "source": "OSINT",
-      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
-      "published": "2026-12-08T15:01:11+00:00"
-    },
-    {
       "source": "HACKER NEWS",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "summary": "630 points · 467 comments",
+      "summary": "918 points · 597 comments",
       "published": "2026-12-08T14:48:53+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "Ask HN: I'm burned out",
       "url": "https://news.ycombinator.com/item?id=50808749",
-      "summary": "610 points · 331 comments",
+      "summary": "946 points · 521 comments",
       "published": "2026-12-08T14:25:02+00:00"
     },
     {
@@ -352,7 +429,7 @@
       "source": "HACKER NEWS",
       "title": "Local LLM development is here?",
       "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "summary": "235 points · 257 comments",
+      "summary": "402 points · 356 comments",
       "published": "2026-12-08T11:43:29+00:00"
     },
     {
@@ -363,104 +440,6 @@
       "published": "2026-12-08T11:39:46+00:00"
     },
     {
-      "source": "OSINT",
-      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
-      "published": "2026-12-08T11:35:20+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
-      "published": "2026-12-08T11:20:18+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "Allstate CEO Says Widespread Tech Outage Was 'Necessary' and Done 'Intentionally'",
-      "url": "https://yro.slashdot.org/story/26/12/08/0654258/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "Allstate CEO Tom Wilson revealed during an internal company event that the insurance giant's widespread technology outage, which began November 23 and disrupted operations for more than a week, was a deliberate shutdown that was both \"necessary\" and done \"intentionally.\" However, Wilson declined to disclose what prompted the extraordinary security measure or confirm whether a cyberattack had occurred. TechCrunch reports: The discussion, titled \"Chat with the Chairs,\" is an internally produced po",
-      "published": "2026-12-08T11:00:00+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
-      "published": "2026-12-08T10:49:13+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, \"we have not identified evidence that",
-      "published": "2026-12-08T08:48:17+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Tell HN: Ten years ago I asked HN for help",
-      "url": "https://news.ycombinator.com/item?id=50805617",
-      "summary": "1420 points · 237 comments",
-      "published": "2026-12-08T08:17:34+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
-      "published": "2026-12-08T07:44:42+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "url": "https://science.slashdot.org/story/26/12/08/0647216/nasa-releases-first-images-from-nancy-grace-roman-space-telescope?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope. They include a 10-billion-pixel mosaic, sweeping views of the Carina and Orion nebulae, the Milky Way's core and Fornax A, plus a coronagraph test that blotted out the light of nearby star Beta Carinae. From a press release: Roman launched Aug. 30, beginning a journey to explore the mysteries of dark energy, dark matter, and other worlds at massive scale and speed. Its first images, the largest of which contains mor",
-      "published": "2026-12-08T07:00:00+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
-      "published": "2026-12-08T06:10:57+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "The New Autodidacts",
-      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
-      "summary": "100 points · 51 comments",
-      "published": "2026-12-08T05:33:10+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "Inside Nvidia's 'Secret Agreement' With Beijing, Hidden From the US Until Last Week",
-      "url": "https://news.slashdot.org/story/26/12/08/0120218/inside-nvidias-secret-agreement-with-beijing-hidden-from-the-us-until-last-week?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "An anonymous reader quotes a report from CBS News: Nvidia made a \"secret agreement\" in 2020 with the Chinese government that helped state-controlled companies circumvent U.S. export controls and buy thousands of its chips, Chinese corporate and government filings show. The giant U.S. chipmaker didn't tell investors about the agreement until more than three years later -- and still hasn't disclosed everything -- including that the deal contained a guarantee that Nvidia would promise \"not to onsho",
-      "published": "2026-12-08T03:30:00+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
-      "published": "2026-12-07T17:50:04+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
-      "published": "2026-12-07T16:12:42+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
-      "published": "2026-12-07T13:44:30+00:00"
-    },
-    {
       "source": "CISA",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -469,17 +448,31 @@
     },
     {
       "source": "HACKER NEWS",
+      "title": "Confessions of a Good Samaritan Coder",
+      "url": "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/",
+      "summary": "14 points · 8 comments",
+      "published": "2026-12-06T15:14:05+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "The 10 Levels of Shader Math",
+      "url": "https://fragcoord.xyz/t/tf1bv2g5",
+      "summary": "110 points · 19 comments",
+      "published": "2026-12-06T03:20:29+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
       "title": "Why did big pharmaceutical companies abandon antibiotics?",
       "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-      "summary": "80 points · 54 comments",
+      "summary": "194 points · 182 comments",
       "published": "2026-12-05T13:10:58+00:00"
     },
     {
       "source": "HACKER NEWS",
-      "title": "The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)",
-      "url": "https://melmagazine.com/en-us/story/mudflap-girl",
-      "summary": "9 points · 0 comments",
-      "published": "2026-12-04T19:53:50+00:00"
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "summary": "164 points · 31 comments",
+      "published": "2026-12-05T07:26:42+00:00"
     },
     {
       "source": "CISA",
@@ -487,6 +480,13 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability CVE-2026-139934 Microsoft Azure API Management Incorrect Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber acto",
       "published": "2026-12-04T12:00:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Cracking the code: How eggshells balance being protective yet breakable",
+      "url": "https://penntoday.upenn.edu/news/how-eggshells-are-strong-but-breakable",
+      "summary": "13 points · 1 comments",
+      "published": "2026-12-03T22:35:52+00:00"
     },
     {
       "source": "OSINT",
