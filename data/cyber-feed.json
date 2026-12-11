@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T18:47:43.434942+00:00",
-  "item_count": 76,
+  "updated": "2026-12-11T09:38:04.396129+00:00",
+  "item_count": 75,
   "sources": [
     "CISA",
     "HACKER NEWS",
@@ -28,6 +28,237 @@
   "items": [
     {
       "source": "OSINT",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+      "published": "2026-12-11T09:34:17+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Microsoft confirms Windows Hello issues after December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+      "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+      "published": "2026-12-11T08:23:15+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
+      "published": "2026-12-11T08:13:21+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
+      "published": "2026-12-11T07:19:57+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
+      "published": "2026-12-11T07:06:30+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+      "published": "2026-12-11T07:04:46+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Putin Wants To Convert Arctic Coal Mines Into Underground Data Centers With US",
+      "url": "https://news.slashdot.org/story/26/12/10/2357232/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Russian President Vladimir Putin has proposed converting coal mines in Russia's Arctic regions into underground AI data centers, inviting U.S. technology companies to jointly develop and operate them. \"We have an absolute competitive advantage,\" Putin said in a televised Q&A, touting the country's cheap energy and abundance of programmers and scientists. \"We could be building and operating these centers jointly.\" Reuters reports: The idea to build data centers together was floated at talks betwe",
+      "published": "2026-12-11T07:00:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also",
+      "published": "2026-12-11T06:35:13+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "How to Make Real Pixel Art Games with AI",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "summary": "106 points · 53 comments",
+      "published": "2026-12-11T06:19:26+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
+      "published": "2026-12-11T05:03:54+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "summary": "404 points · 80 comments",
+      "published": "2026-12-11T05:00:21+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "NIH Director Says 'Havana Syndrome' Research Was Manipulated",
+      "url": "https://science.slashdot.org/story/26/12/10/2322243/nih-director-says-havana-syndrome-research-was-manipulated?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "An anonymous reader quotes a report from Politico: The director of the National Institutes of Health said Wednesday that its research into the mysterious illnesses known as Havana syndrome was manipulated by parts of the U.S. intelligence community with the cooperation of scientists from the government's top medical research agency. The director of the NIH, Jay Bhattacharya, apologized to the victims in an exclusive interview with the Axel Springer Global Reporters Network, of which POLITICO is ",
+      "published": "2026-12-11T03:30:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "summary": "571 points · 284 comments",
+      "published": "2026-12-11T02:39:54+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "summary": "196 points · 110 comments",
+      "published": "2026-12-11T01:58:35+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Pretraining data can play a large role in misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "summary": "170 points · 121 comments",
+      "published": "2026-12-11T01:42:06+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "summary": "133 points · 48 comments",
+      "published": "2026-12-11T00:31:36+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Jensen Huang Pledges to Remake Chip Business to Prevent Smuggling",
+      "url": "https://yro.slashdot.org/story/26/12/10/2333224/jensen-huang-pledges-to-remake-chip-business-to-prevent-smuggling?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Nvidia CEO Jensen Huang told the House Intelligence Committee on Thursday that the company plans to overhaul its overseas business model to prevent chip smuggling, replacing outright chip sales to foreign intermediaries with a system in which those companies assemble supercomputers that Nvidia retains ownership of and leases to cloud operators. \"This way, Nvidia will have more control over where its chips ultimately end up,\" reports The New York Times. From the report: In Mr. Huang's opening sta",
+      "published": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "summary": "164 points · 65 comments",
+      "published": "2026-12-10T23:32:35+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+      "published": "2026-12-10T23:15:51+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "GitHub Sponsors Bug Mistook Donations For Processing Fees For Over Two Years",
+      "url": "https://news.slashdot.org/story/26/12/10/2138228/github-sponsors-bug-mistook-donations-for-processing-fees-for-over-two-years?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Ancient Slashdot reader ewhac writes: A thread on Mastodon is revealing that Microsoft may have been appropriating up to 100% of one-time sponsorship donations as \"fees.\" GitHub's claimed fee for processing one-time donations from organization accounts is 6%. However, in a post to his personal blog, Zsolt Ero, the founder of OpenFreeMap, cross-referenced GitHub's notifications of one-time donations against actual disbursements to his accounts and found that, for a $1,000 donation, GitHub was add",
+      "published": "2026-12-10T23:00:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+      "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+      "published": "2026-12-10T22:37:40+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://it.slashdot.org/story/26/12/10/2039218/microsoft-patches-1300-flaws-warns-of-exchange-zero-day?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Microsoft's final Patch Tuesday of 2026 addressed 1,326 security vulnerabilities, including 105 rated critical. Microsoft also warned of an actively exploited, unpatched Outlook Web Access zero-day (CVE-2026-145693) that allows attackers to read or send emails from vulnerable Exchange Server mailboxes. KrebsOnSecurity reports: Chris Goettl, vice president of product management at Ivanti, said Microsoft has re-enabled the temporary mitigation it used for a previous Exchange zero-day in July (CVE-",
+      "published": "2026-12-10T22:00:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+      "published": "2026-12-10T21:38:10+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Amazon Plans 'Slew' of Mobile Devices for Alexa Agent Starting in 2027",
+      "url": "https://hardware.slashdot.org/story/26/12/10/2027259/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Amazon's devices chief Panos Panay says the company plans a \"slew\" of pocketable, agent-style Alexa gadgets starting in 2027 (source paywalled; alternative source) as it chases Meta, OpenAI and Apple into AI hardware. \"There's no question the agentic capabilities that we're bringing -- and the deeper reasoning that are coming to core Alexa in the home -- now need to translate to the deeper reasoning and the agentic capabilities in the pocket,\" Panay said. \"Our customers are asking for it. They w",
+      "published": "2026-12-10T21:00:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Bring back netbooks please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "summary": "399 points · 400 comments",
+      "published": "2026-12-10T20:48:43+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Visualizing code helps a lot",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "summary": "253 points · 88 comments",
+      "published": "2026-12-10T20:24:57+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+      "published": "2026-12-10T20:18:19+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "summary": "622 points · 330 comments",
+      "published": "2026-12-10T20:13:06+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "summary": "585 points · 199 comments",
+      "published": "2026-12-10T20:01:47+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Microsoft Solitaire Collection's Long Road to a $19.99 Ad-Free Subscription",
+      "url": "https://news.slashdot.org/story/26/12/10/1925234/microsoft-solitaire-collections-long-road-to-a-1999-ad-free-subscription?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Microsoft Solitaire, once a free built-in game from Windows 3.0 through Windows 7, now shows ads on Windows 11 and charges $2.99 a month or $19.99 a year for ad-free Premium on one device. How did we get here? Windows Latest explains: When people talk about Solitaire, what they are mostly referring to is Klondike. This was the addictive little game Microsoft bundled with Windows 3.0 in 1990. Not so surprisingly, the game stuck around through Windows 7. Those were the times when you could simply ",
+      "published": "2026-12-10T20:00:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
+      "published": "2026-12-10T19:39:59+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Grafana introduces open-weight models for Observability",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "summary": "279 points · 21 comments",
+      "published": "2026-12-10T19:37:37+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Anthropic CEO Dario Amodei Named Time's 2026 Person of the Year",
+      "url": "https://slashdot.org/story/26/12/10/1813209/anthropic-ceo-dario-amodei-named-times-2026-person-of-the-year?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "TIME has named Anthropic co-founder and CEO Dario Amodei its 2026 Person of the Year, following the company's record-breaking $81 billion IPO in November at a $1.5 trillion valuation. The magazine highlighted Amodei's influence over the rapidly evolving AI industry, including his calls to slow the development of increasingly powerful models and his warnings about mass job displacement, bioterrorism and the potential loss of control over AI systems. \"More than anyone else, Amodei is the author of",
+      "published": "2026-12-10T19:00:00+00:00"
+    },
+    {
+      "source": "OSINT",
       "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
       "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
       "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
@@ -35,17 +266,10 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "CSS Wrapped 2026",
-      "url": "https://developer.chrome.com/blog/css-wrapped-2026",
-      "summary": "4 points · 0 comments",
-      "published": "2026-12-10T18:42:38+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Private equity is making pet care worse, vets and owners say",
-      "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
-      "summary": "60 points · 20 comments",
-      "published": "2026-12-10T18:25:25+00:00"
+      "title": "Evangelion UI",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "summary": "702 points · 129 comments",
+      "published": "2026-12-10T18:28:53+00:00"
     },
     {
       "source": "OSINT",
@@ -86,7 +310,7 @@
       "source": "HACKER NEWS",
       "title": "Gemini Transcribe 1",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "summary": "165 points · 63 comments",
+      "summary": "515 points · 273 comments",
       "published": "2026-12-10T17:17:34+00:00"
     },
     {
@@ -111,13 +335,6 @@
       "published": "2026-12-10T16:23:21+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-      "url": "https://news.ycombinator.com/item?id=50840177",
-      "summary": "79 points · 64 comments",
-      "published": "2026-12-10T16:14:23+00:00"
-    },
-    {
       "source": "SLASHDOT",
       "title": "Polymarket Claims Free Speech Protections In 'Hail Mary' Effort To Avoid Ban",
       "url": "https://news.slashdot.org/story/26/12/10/1454243/polymarket-claims-free-speech-protections-in-hail-mary-effort-to-avoid-ban?utm_source=atom1.0mainlinkanon&utm_medium=feed",
@@ -132,39 +349,11 @@
       "published": "2026-12-10T14:04:41+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "summary": "191 points · 22 comments",
-      "published": "2026-12-10T14:04:16+00:00"
-    },
-    {
       "source": "OSINT",
       "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
       "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
       "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was",
       "published": "2026-12-10T14:00:57+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "summary": "449 points · 72 comments",
-      "published": "2026-12-10T12:50:21+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Programming Vehicles in Games",
-      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
-      "summary": "126 points · 31 comments",
-      "published": "2026-12-10T12:48:51+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Unpatched Critical Vulnerabilities in Orjson",
-      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-      "summary": "150 points · 24 comments",
-      "published": "2026-12-10T12:32:16+00:00"
     },
     {
       "source": "OSINT",
@@ -174,11 +363,11 @@
       "published": "2026-12-10T12:15:11+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "summary": "2511 points · 625 comments",
-      "published": "2026-12-10T12:11:35+00:00"
+      "source": "CISA",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability CVE-2026-136858 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability CVE-2026-147577 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vul",
+      "published": "2026-12-10T12:00:00+00:00"
     },
     {
       "source": "CISA",
@@ -189,9 +378,16 @@
     },
     {
       "source": "CISA",
-      "title": "Sungrow Logger1000A",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A CVSS Vendor Equipment v3 9.9 Sungrow Logger1000A 4 Vulnerabilities Use of Hard-coded Credentials, Hidden Functionality, Improper Verification of Cryptographic Signature, Use of Hard-coded Cryptographic Key Background Critic",
+      "title": "Sunhillo Sureline",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline CVSS Vendor Equipment v3 9.8 Sunhillo Sureline 5 Vulnerabilities Use of Hard-coded Credentials, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), Improper Neutralization of Special Elements used in an OS Command ('OS Co",
+      "published": "2026-12-10T12:00:00+00:00"
+    },
+    {
+      "source": "CISA",
+      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / DynamoDB) >=4.0.17| =5.0.0| Azure Injector (IoT Hub / IoT Central / IoT Edge Hub / Event Hub) >=4.0.17| =5.0.0| Google Cloud Injector >=4.0.17| =5.0.0| MQTT Engine >=4.0.23| =5.0.0| MQTT Transmission >=4.0.0| =5.0.0| =3.4.6|",
       "published": "2026-12-10T12:00:00+00:00"
     },
     {
@@ -199,6 +395,13 @@
       "title": "Dynon SkyView HDX EFIS",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView HDX SV-HDX1100 SkyView HDX SV-HDX800 CVSS Vendor Equipment v3 9.3 Dynon SkyView HDX SV-HDX1100 2 Vulnerabilities Missing Authentication for Critical Function, Exposed Dangerous Method or Function Background Critical Infr",
+      "published": "2026-12-10T12:00:00+00:00"
+    },
+    {
+      "source": "CISA",
+      "title": "Sungrow Logger1000A",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A CVSS Vendor Equipment v3 9.9 Sungrow Logger1000A 4 Vulnerabilities Use of Hard-coded Credentials, Hidden Functionality, Improper Verification of Cryptographic Signature, Use of Hard-coded Cryptographic Key Background Critic",
       "published": "2026-12-10T12:00:00+00:00"
     },
     {
@@ -217,24 +420,17 @@
     },
     {
       "source": "CISA",
-      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / DynamoDB) >=4.0.17| =5.0.0| Azure Injector (IoT Hub / IoT Central / IoT Edge Hub / Event Hub) >=4.0.17| =5.0.0| Google Cloud Injector >=4.0.17| =5.0.0| MQTT Engine >=4.0.23| =5.0.0| MQTT Transmission >=4.0.0| =5.0.0| =3.4.6|",
-      "published": "2026-12-10T12:00:00+00:00"
-    },
-    {
-      "source": "CISA",
-      "title": "Sunhillo Sureline",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline CVSS Vendor Equipment v3 9.8 Sunhillo Sureline 5 Vulnerabilities Use of Hard-coded Credentials, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), Improper Neutralization of Special Elements used in an OS Command ('OS Co",
-      "published": "2026-12-10T12:00:00+00:00"
-    },
-    {
-      "source": "CISA",
       "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
       "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. Successful exploitation of this vulnerability could result in cyber threat actors stealing dat",
       "published": "2026-12-10T12:00:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "summary": "53 points · 213 comments",
+      "published": "2026-12-10T11:40:19+00:00"
     },
     {
       "source": "OSINT",
@@ -245,9 +441,9 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
-      "summary": "698 points · 318 comments",
+      "title": "New Danish social network Theta reaches 86k users in two days",
+      "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+      "summary": "925 points · 398 comments",
       "published": "2026-12-10T11:14:54+00:00"
     },
     {
@@ -258,174 +454,6 @@
       "published": "2026-12-10T11:00:00+00:00"
     },
     {
-      "source": "OSINT",
-      "title": "Microsoft fixes printing issues triggered by security updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-      "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
-      "published": "2026-12-10T10:52:26+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-      "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
-      "published": "2026-12-10T10:45:54+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "summary": "856 points · 534 comments",
-      "published": "2026-12-10T10:10:33+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-      "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
-      "published": "2026-12-10T09:44:22+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-      "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
-      "published": "2026-12-10T08:40:20+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-      "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
-      "published": "2026-12-10T08:01:11+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-      "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
-      "published": "2026-12-10T07:35:31+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
-      "published": "2026-12-10T07:27:01+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "NASA's Mars Odyssey Orbiter Ends 25-Year Mission",
-      "url": "https://science.slashdot.org/story/26/12/10/0449202/nasas-mars-odyssey-orbiter-ends-25-year-mission?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "NASA has ended its Mars Odyssey mission after more than 25 years in orbit around the Red Planet. \"On Dec. 6, the team observed a pressure drop in the spacecraft's propellant tanks that was expected to occur when they were almost out of fuel,\" NASA wrote in the statement. \"The mission now estimates Odyssey has only a day or two of fuel left.\" Space.com reports: NASA's Mars Odyssey spacecraft launched in April 2001 and entered orbit around Mars in October of that year. Over the course of its missi",
-      "published": "2026-12-10T07:00:00+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
-      "published": "2026-12-10T06:41:22+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
-      "published": "2026-12-10T06:25:53+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
-      "published": "2026-12-10T06:20:08+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Run iOS 27 as an App on Android",
-      "url": "https://github.com/tiann/iDroid",
-      "summary": "465 points · 159 comments",
-      "published": "2026-12-10T04:39:10+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "Italy Strikes Deal With NASA To Build First Home For Humans On the Moon",
-      "url": "https://science.slashdot.org/story/26/12/10/0049245/italy-strikes-deal-with-nasa-to-build-first-home-for-humans-on-the-moon?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "An anonymous reader quotes a report from The Guardian: Italy has struck a deal with the US to build the first home for humans on the moon -- a move the Italian prime minister, Giorgia Meloni, hailed as a \"significant achievement.\" The deal between the Italian space agency and NASA to develop a pressurized habitat on the lunar surface is the first big partnership agreement made by the US space agency since announcing plans earlier this year to build a permanent base on the moon by 2032 as part of",
-      "published": "2026-12-10T03:30:00+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "Yogurt Returns In 'Spaceballs: The New One' Teaser Trailer",
-      "url": "https://entertainment.slashdot.org/story/26/12/09/2238201/yogurt-returns-in-spaceballs-the-new-one-teaser-trailer?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "A new teaser trailer for Spaceballs: The New One, the sequel to Mel Brooks' 1987 cult classic, is out and features the return of Rick Moranis as Dark Helmet alongside original cast members Bill Pullman, Daphne Zuniga and George Wyner. The film arrives in theaters on April 23, 2027. From a report: According to an official description, the sequel to 1987's Spaceballs puts a fresh spin on the beloved parody while poking fun at reboots, sequels and Hollywood's obsession with franchises like Dune, St",
-      "published": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-      "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
-      "published": "2026-12-09T23:05:10+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "Photographer Who Captured Windows XP's Iconic 'Bliss' Wallpaper Has Died",
-      "url": "https://tech.slashdot.org/story/26/12/09/2148242/photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "Charles \"Chuck\" O'Rear, the photographer who captured Windows XP's iconic \"Bliss\" wallpaper, died on November 17 at the age of 84 following a battle with cancer. Some consider \"Bliss\" the most-viewed photograph of all time. PC Gamer reports: You may not recognize O'Rear's name, but you're almost certainly familiar with Bliss, an image so iconic it has its own Wikipedia entry. Originally entitled Bucolic Green Hills, the photo was taken in 1996 near California's Napa-Sonoma county line: The hill ",
-      "published": "2026-12-09T23:00:00+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key In 21 Seconds",
-      "url": "https://tech.slashdot.org/story/26/12/09/2143253/google-says-13-quantum-computers-could-crack-a-bitcoin-key-in-21-seconds?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "Researchers at Google Quantum AI and Sweden's KTH Royal Institute of Technology estimate that 13 networked quantum computers could crack a Bitcoin private key in approximately 21 seconds, raising the theoretical probability of recovering a key before a transaction is confirmed from 61.4% to 96.6%. However, the hardware needed to execute such an attack doesn't yet exist, and Bitcoin developers are already exploring quantum-resistant cryptography. Decrypt reports: Under the researchers' assumption",
-      "published": "2026-12-09T22:00:00+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "Kodak Revives Microfilm Production As Analog Backup With 500-Year Shelf Life",
-      "url": "https://hardware.slashdot.org/story/26/12/09/2012251/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "Kodak is reviving microfilm production after discontinuing it in 2023, offering libraries, government agencies and businesses an analog backup against cyberattacks and digital data loss. Starting in 2027, the company will offer 16mm and 35mm microfilm products worldwide that can last up to 500 years when properly processed and stored. An anonymous reader shares an excerpt from an Ars Technica article: As a 19th-century invention, microfilm has proven a stable and enduring technology for preservi",
-      "published": "2026-12-09T21:00:00+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-      "published": "2026-12-09T20:57:15+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-      "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-      "published": "2026-12-09T20:11:08+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "Rivian Unveils Hands-Free Driving System and Purpose-Built D2 Robotaxi",
-      "url": "https://tech.slashdot.org/story/26/12/09/1946250/rivian-unveils-hands-free-driving-system-and-purpose-built-d2-robotaxi?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "During its \"Autonomy & AI Day\" event in California today, Rivian announced a Tesla-like hands-free driving system capable of navigating city streets, intersections and traffic signals under human supervision. The point-to-point driving system will cost $2,500 upfront or $49.99 per month, with a broader rollout expected by mid-2027. CNBC reports: Rivian Automotive announced plans Wednesday to roll out new hands-free driving technologies and said it's working with Anthropic to add Claude artificia",
-      "published": "2026-12-09T20:00:00+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "Samsung Makes Its Largest-Ever Acquisition With $14.5 Billion Purchase of Modexus",
-      "url": "https://slashdot.org/story/26/12/09/1846221/samsung-makes-its-largest-ever-acquisition-with-145-billion-purchase-of-modexus?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "Samsung Electronics has agreed to acquire U.S. cooling systems maker Modexus Solutions for approximately $14.5 billion in its largest-ever acquisition, \"as the South Korean tech giant seeks to expand its presence in the fast-growing AI data center cooling market,\" reports CNBC. The deal surpasses Samsung's $8 billion purchase of Harman International in 2017. From the report: The acquisition announced Wednesday has been unanimously approved by the boards of both companies, and will see Samsung ac",
-      "published": "2026-12-09T19:00:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
-      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
-      "summary": "144 points · 64 comments",
-      "published": "2026-12-09T12:09:04+00:00"
-    },
-    {
       "source": "CISA",
       "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
@@ -434,31 +462,17 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-      "summary": "226 points · 115 comments",
-      "published": "2026-12-09T01:34:33+00:00"
+      "title": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
+      "url": "https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec",
+      "summary": "22 points · 5 comments",
+      "published": "2026-12-09T11:32:07+00:00"
     },
     {
-      "source": "OSINT",
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
-      "published": "2026-12-09T00:42:14+00:00"
-    },
-    {
-      "source": "CISA",
-      "title": "Siemens Desigo CC, Siveillance Control",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. For your system to be exposed to this vulnerability, all of the fol",
-      "published": "2026-12-08T12:00:00+00:00"
-    },
-    {
-      "source": "CISA",
-      "title": "Hitachi Energy RTU500 series CMU",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-      "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the mitigation/remediation. The following versions of Hitachi Energy RTU500 series CMU are affected: RTU500 series CMU Firmware vers:RTU500_series_CMU_Firmware/>=13.5.1| =13.6.1| =13.7.1| =13.",
-      "published": "2026-12-08T12:00:00+00:00"
+      "source": "HACKER NEWS",
+      "title": "A tale of two production designs: Ramayana and Whalefall",
+      "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+      "summary": "10 points · 1 comments",
+      "published": "2026-12-09T09:57:31+00:00"
     },
     {
       "source": "CISA",
@@ -468,32 +482,11 @@
       "published": "2026-12-08T12:00:00+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "Beyond Booleans (2025)",
-      "url": "https://overreacted.io/beyond-booleans/",
-      "summary": "27 points · 4 comments",
-      "published": "2026-12-08T01:55:28+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Raspberry Pi 5 sees suspend to RAM support",
-      "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
-      "summary": "177 points · 76 comments",
-      "published": "2026-12-07T17:43:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "C# NATS: C# AI and distributed computing",
-      "url": "https://github.com/nats-io/nats.net",
-      "summary": "48 points · 15 comments",
-      "published": "2026-12-07T16:44:04+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "The Future of Transistor Wires Is the Topological Conductor",
-      "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
-      "summary": "22 points · 4 comments",
-      "published": "2026-12-07T07:42:20+00:00"
+      "source": "CISA",
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. For your system to be exposed to this vulnerability, all of the fol",
+      "published": "2026-12-08T12:00:00+00:00"
     },
     {
       "source": "OSINT",
