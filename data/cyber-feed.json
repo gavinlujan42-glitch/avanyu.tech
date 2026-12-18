@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:22:35.373473+00:00",
+  "updated": "2026-12-18T05:48:10.443417+00:00",
   "item_count": 75,
   "sources": [
     "CISA",
@@ -27,6 +27,69 @@
   ],
   "items": [
     {
+      "source": "OSINT",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
+      "published": "2026-12-18T05:21:43+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
+      "published": "2026-12-18T05:21:26+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+      "published": "2026-12-18T05:18:19+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "summary": "33 points · 11 comments",
+      "published": "2026-12-18T04:55:30+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "US Population Grows At Lowest Rate In History, Census Numbers Show",
+      "url": "https://news.slashdot.org/story/26/12/17/1740259/us-population-grows-at-lowest-rate-in-history-census-numbers-show?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "An anonymous reader quotes a report from The New York Times: The American population grew at the slowest rate in history, new federal numbers show, driven by the Trump administration's sweeping crackdown on immigration. For the first time since the 1930s, more people left the country than arrived, a major reversal with far-reaching implications for the nation's fiscal and economic health. In the year that ended on July 1, 2026, net immigration fell to a loss of 28,000 people, down from an increa",
+      "published": "2026-12-18T03:30:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "summary": "37 points · 7 comments",
+      "published": "2026-12-18T02:53:49+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "url": "https://github.com/tczajka/slow-sort",
+      "summary": "24 points · 7 comments",
+      "published": "2026-12-18T02:14:33+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Mathocalypse Tracker",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "summary": "108 points · 85 comments",
+      "published": "2026-12-18T00:33:39+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "url": "https://www.pi.website/blog/pi1",
+      "summary": "84 points · 21 comments",
+      "published": "2026-12-18T00:32:18+00:00"
+    },
+    {
       "source": "SLASHDOT",
       "title": "'When Claude Still Meant Shannon and User IDs Were Small'",
       "url": "https://tech.slashdot.org/story/26/12/17/1750259/when-claude-still-meant-shannon-and-user-ids-were-small?utm_source=atom1.0mainlinkanon&utm_medium=feed",
@@ -41,39 +104,11 @@
       "published": "2026-12-17T23:00:00+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "url": "https://github.com/FedNazar/KittenRed",
-      "summary": "26 points · 5 comments",
-      "published": "2026-12-17T22:46:15+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Pangram Bounty Claimed",
-      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "summary": "127 points · 65 comments",
-      "published": "2026-12-17T22:46:08+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "url": "https://lukstei.com/dsh-plugins/",
-      "summary": "22 points · 1 comments",
-      "published": "2026-12-17T22:30:17+00:00"
-    },
-    {
       "source": "SLASHDOT",
       "title": "Microsoft: Users May Need To Reinstall Windows To Fix Update Failures",
       "url": "https://tech.slashdot.org/story/26/12/17/2039224/microsoft-users-may-need-to-reinstall-windows-to-fix-update-failures?utm_source=atom1.0mainlinkanon&utm_medium=feed",
       "summary": "Longtime Slashdot reader schwit1 shares a report from BleepingComputer: Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. Microsoft acknowledged the bug on Friday, after widespread user reports of failures to install the KB5135566 Windows 11 cumulative update with error code 0x800f081f. As the company said in a service alert seen by BleepingComputer, this issue affects systems running Windows 11 24H",
       "published": "2026-12-17T22:00:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "url": "https://www.workatastartup.com/jobs/131519",
-      "summary": "1 points · 0 comments",
-      "published": "2026-12-17T21:00:10+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -86,14 +121,14 @@
       "source": "HACKER NEWS",
       "title": "Keycloak authentication bypass/account takeover vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "summary": "241 points · 54 comments",
+      "summary": "323 points · 97 comments",
       "published": "2026-12-17T20:44:55+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "Magnolia, a free post-quantum CA operated in Europe",
       "url": "https://blog.magnolia-ca.eu/hello/",
-      "summary": "116 points · 11 comments",
+      "summary": "226 points · 34 comments",
       "published": "2026-12-17T20:30:57+00:00"
     },
     {
@@ -125,13 +160,6 @@
       "published": "2026-12-17T19:24:00+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "Mojo v1.3.0",
-      "url": "https://mojolang.org/releases/v1.3.0/",
-      "summary": "95 points · 31 comments",
-      "published": "2026-12-17T19:02:31+00:00"
-    },
-    {
       "source": "SLASHDOT",
       "title": "Canada's New Surveillance Law Creates the Very Threat Its Government Warns About",
       "url": "https://news.slashdot.org/story/26/12/17/1855227/canadas-new-surveillance-law-creates-the-very-threat-its-government-warns-about?utm_source=atom1.0mainlinkanon&utm_medium=feed",
@@ -149,7 +177,7 @@
       "source": "HACKER NEWS",
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
-      "summary": "877 points · 237 comments",
+      "summary": "1157 points · 315 comments",
       "published": "2026-12-17T18:33:57+00:00"
     },
     {
@@ -163,7 +191,7 @@
       "source": "HACKER NEWS",
       "title": "1Password autofill leaked name, email and partial card numbers",
       "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "summary": "287 points · 144 comments",
+      "summary": "399 points · 194 comments",
       "published": "2026-12-17T17:43:42+00:00"
     },
     {
@@ -177,7 +205,7 @@
       "source": "HACKER NEWS",
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
-      "summary": "450 points · 261 comments",
+      "summary": "548 points · 323 comments",
       "published": "2026-12-17T17:05:34+00:00"
     },
     {
@@ -219,7 +247,7 @@
       "source": "HACKER NEWS",
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "url": "https://opencode.ai/changelog/v2.6.0",
-      "summary": "782 points · 448 comments",
+      "summary": "878 points · 508 comments",
       "published": "2026-12-17T15:01:06+00:00"
     },
     {
@@ -247,7 +275,7 @@
       "source": "HACKER NEWS",
       "title": "Bill C-22's passage is a generational mistake",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "summary": "1211 points · 345 comments",
+      "summary": "1396 points · 389 comments",
       "published": "2026-12-17T14:24:52+00:00"
     },
     {
@@ -261,7 +289,7 @@
       "source": "HACKER NEWS",
       "title": "BX3D Engine for NES",
       "url": "https://www.bxfoundry.com/bx3d/",
-      "summary": "88 points · 15 comments",
+      "summary": "157 points · 23 comments",
       "published": "2026-12-17T14:05:39+00:00"
     },
     {
@@ -294,9 +322,9 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "UK House of Lords to be replaced with elected Senate",
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
       "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-      "summary": "237 points · 249 comments",
+      "summary": "320 points · 341 comments",
       "published": "2026-12-17T12:12:01+00:00"
     },
     {
@@ -412,27 +440,6 @@
       "published": "2026-12-17T10:00:00+00:00"
     },
     {
-      "source": "OSINT",
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years. \"These releases are part of PHP's",
-      "published": "2026-12-17T08:47:35+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
-      "published": "2026-12-17T08:36:28+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
-      "published": "2026-12-17T08:30:11+00:00"
-    },
-    {
       "source": "SLASHDOT",
       "title": "Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop",
       "url": "https://tech.slashdot.org/story/26/12/17/0710250/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop?utm_source=atom1.0mainlinkanon&utm_medium=feed",
@@ -441,17 +448,17 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "Unshredding the Epstein Files",
-      "url": "https://thijs.net/posts/epstein-files-unshredded",
-      "summary": "366 points · 119 comments",
-      "published": "2026-12-17T04:44:07+00:00"
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "summary": "177 points · 87 comments",
+      "published": "2026-12-17T06:42:36+00:00"
     },
     {
-      "source": "SLASHDOT",
-      "title": "Cutting Power To Data Centers May Be Only Way To Prevent Rolling Outages In Summer",
-      "url": "https://hardware.slashdot.org/story/26/12/16/2339231/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "An anonymous reader quotes a report from the Associated Press: The largest electric grid operator in the U.S. said Wednesday that it may have to cut power to data centers to avoid imposing rolling outages across the Washington, D.C., metropolitan area during the hottest days next summer. PJM, which operates a grid serving 65 million people from the mid-Atlantic states to Illinois, has struggled more than any other grid operator in the U.S. to keep up with the fast-growing demand for power from e",
-      "published": "2026-12-17T03:30:00+00:00"
+      "source": "HACKER NEWS",
+      "title": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "summary": "541 points · 210 comments",
+      "published": "2026-12-17T04:44:07+00:00"
     },
     {
       "source": "OSINT",
@@ -464,21 +471,14 @@
       "source": "HACKER NEWS",
       "title": "Google Search now forcing login after 30 results",
       "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "summary": "331 points · 195 comments",
+      "summary": "439 points · 241 comments",
       "published": "2026-12-17T00:17:40+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
-      "summary": "91 points · 86 comments",
-      "published": "2026-12-16T23:36:45+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "Internet Friends",
       "url": "https://xkcd.com/3338/",
-      "summary": "1698 points · 341 comments",
+      "summary": "2356 points · 468 comments",
       "published": "2026-12-16T18:53:47+00:00"
     },
     {
