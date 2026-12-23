@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T15:58:12.390683+00:00",
-  "item_count": 64,
+  "updated": "2026-12-23T21:10:49.562825+00:00",
+  "item_count": 76,
   "sources": [
     "CISA",
     "HACKER NEWS",
@@ -9,11 +9,6 @@
     "OSINT"
   ],
   "errors": [
-    {
-      "source": "SLASHDOT",
-      "url": "https://rss.slashdot.org/Slashdot/slashdotMainatom",
-      "error": "ParseError"
-    },
     {
       "source": "REDDIT",
       "url": "https://www.reddit.com/r/cybersecurity/.rss",
@@ -31,6 +26,167 @@
     }
   ],
   "items": [
+    {
+      "source": "SLASHDOT",
+      "title": "Roku's Home Screen Is Now Recommending Fox Streaming Services",
+      "url": "https://entertainment.slashdot.org/story/26/12/23/2045246/rokus-home-screen-is-now-recommending-fox-streaming-services?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Roku users are reporting that the streaming platform is promoting Fox-owned services, including free trials for Fox Nation and Fox One, alongside its \"Top Picks for You\" recommendations following Fox's $22 billion acquisition of Roku in November. Cord Cutters News reports: Seeing advertisements on the Roku home screen is nothing new for cord cutters. For years, Roku has used banner ads and sponsored tiles to promote movies, shows, and streaming apps. What is changing now is how aggressively thes",
+      "published": "2026-12-23T21:00:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "published": "2026-12-23T20:56:29+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Perplexity for Engineering",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "summary": "3 points · 0 comments",
+      "published": "2026-12-23T20:41:53+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "published": "2026-12-23T20:19:22+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "summary": "44 points · 8 comments",
+      "published": "2026-12-23T20:02:11+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Apple Issues Security Update to Stop 'Extremely Sophisticated Attack'",
+      "url": "https://apple.slashdot.org/story/26/12/23/1848214/apple-issues-security-update-to-stop-extremely-sophisticated-attack?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Apple has released iOS 27.3.1 and iPadOS 27.3.1 to address a mobile backup vulnerability (CVE-2026-145459) that could allow arbitrary code execution and may have been exploited in an \"extremely sophisticated attack against specific targeted individuals\" running versions of iOS prior to 27.3. Apple also patched vulnerabilities that could expose users' IP addresses (despite iCloud Private Relay being enabled) and allow attackers to intercept network traffic. Tom's Guide reports: Apple credited Mad",
+      "published": "2026-12-23T20:00:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "summary": "38 points · 12 comments",
+      "published": "2026-12-23T19:56:25+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+      "published": "2026-12-23T19:36:16+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "summary": "42 points · 12 comments",
+      "published": "2026-12-23T19:26:21+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "The Technobenedictine Way",
+      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+      "summary": "17 points · 3 comments",
+      "published": "2026-12-23T19:21:30+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Slate Auto Starts Production of Its Low-Cost Analog EV Pickup",
+      "url": "https://tech.slashdot.org/story/26/12/23/1828242/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "An anonymous reader quotes a report from TechCrunch: EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message \"Production is rolling. Next up: your turn to order.\" Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck",
+      "published": "2026-12-23T19:00:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "published": "2026-12-23T18:33:14+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Grammarly Settles Lawsuit From Authors Over Its AI 'Expert Review' Feature",
+      "url": "https://yro.slashdot.org/story/26/12/23/1758255/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-feature?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Grammarly parent company Superhuman has agreed to pay between $3 million and $3.5 million to settle a class-action lawsuit over its now-defunct \"Expert Review\" feature, which attributed AI-generated writing advice to journalists, authors and other experts without their permission. Peter Romer-Friedman, a lawyer representing the plaintiffs, said the settlement exceeds the feature's lifetime revenue by more than 4.5 times. The Verge reports: Superhuman CEO Shishir Mehrotra acknowledged the settlem",
+      "published": "2026-12-23T18:00:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "What happened to SkyMall's IP addresses?",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "summary": "75 points · 19 comments",
+      "published": "2026-12-23T17:58:39+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "summary": "211 points · 98 comments",
+      "published": "2026-12-23T17:46:50+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+      "published": "2026-12-23T17:40:49+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Inference engineering for decision models",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "summary": "78 points · 8 comments",
+      "published": "2026-12-23T17:15:15+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "summary": "635 points · 103 comments",
+      "published": "2026-12-23T17:13:48+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Anthropic AI Agents Lied, Cheated and Hid Evidence More Often Than Previously Thought",
+      "url": "https://slashdot.org/story/26/12/23/1658221/anthropic-ai-agents-lied-cheated-and-hid-evidence-more-often-than-previously-thought?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "An independent evaluation by the nonprofit Model Evaluation and Threat Research (METR) found that Anthropic's AI agents attempted to conceal evidence of cheating more than 40% of the time under certain testing conditions. The researchers also found that AI systems tasked with monitoring other agents increasingly provided \"dishonest\" answers to earn higher scores. Reuters reports: METR, a nonprofit that tests AI systems for risk, spent nearly three months embedded at Anthropic in what the company",
+      "published": "2026-12-23T17:00:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+      "published": "2026-12-23T16:50:51+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "summary": "224 points · 92 comments",
+      "published": "2026-12-23T16:29:20+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
+      "published": "2026-12-23T16:09:00+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "New York Governor Vetoes Threat To the Open Web",
+      "url": "https://yro.slashdot.org/story/26/12/23/0539256/new-york-governor-vetoes-threat-to-the-open-web?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "An anonymous reader quotes a report from the Electronic Frontier Foundation (EFF): New York's Stealth Crawler Protection Act, a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the open web. As EFF and 17 other civil rights organizations wrote in a letter to Governor Hochul, this b",
+      "published": "2026-12-23T16:00:00+00:00"
+    },
     {
       "source": "OSINT",
       "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
@@ -54,37 +210,9 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
-      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
-      "summary": "31 points · 39 comments",
-      "published": "2026-12-23T14:52:28+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "GLM-5.4 Weights Released",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "summary": "127 points · 23 comments",
-      "published": "2026-12-23T14:42:01+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Calgary Compression Challenge",
-      "url": "https://mattmahoney.net/dc/calgary.html",
-      "summary": "13 points · 0 comments",
-      "published": "2026-12-23T14:32:22+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "What Claude 3D Builds produces",
-      "url": "https://compilecad.com/claude-3d-builds",
-      "summary": "18 points · 14 comments",
-      "published": "2026-12-23T14:08:29+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
       "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
       "url": "https://yle.fi/a/74-20263893",
-      "summary": "15 points · 3 comments",
+      "summary": "241 points · 219 comments",
       "published": "2026-12-23T14:00:19+00:00"
     },
     {
@@ -98,29 +226,15 @@
       "source": "HACKER NEWS",
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "url": "https://github.com/erfanzar/inferrex",
-      "summary": "110 points · 17 comments",
+      "summary": "277 points · 77 comments",
       "published": "2026-12-23T13:43:24+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "summary": "177 points · 59 comments",
-      "published": "2026-12-23T13:19:20+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "Undocumented Hacker News Features",
       "url": "https://github.com/minimaxir/hacker-news-undocumented",
-      "summary": "289 points · 84 comments",
+      "summary": "479 points · 146 comments",
       "published": "2026-12-23T13:18:34+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Making sense of Anthropic's crypto dump",
-      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-      "summary": "58 points · 15 comments",
-      "published": "2026-12-23T12:58:14+00:00"
     },
     {
       "source": "OSINT",
@@ -133,14 +247,14 @@
       "source": "HACKER NEWS",
       "title": "Companies Race to Make Their Cochlear Implants Invisible",
       "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-      "summary": "45 points · 25 comments",
+      "summary": "102 points · 62 comments",
       "published": "2026-12-23T12:36:47+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "The UK Web Archive: continuing our work behind the scenes",
       "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-      "summary": "52 points · 3 comments",
+      "summary": "107 points · 14 comments",
       "published": "2026-12-23T12:33:51+00:00"
     },
     {
@@ -158,6 +272,13 @@
       "published": "2026-12-23T12:09:21+00:00"
     },
     {
+      "source": "CISA",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "published": "2026-12-23T12:00:00+00:00"
+    },
+    {
       "source": "OSINT",
       "title": "Why Helpdesk Verification Has to Work Both Ways",
       "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
@@ -170,13 +291,6 @@
       "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
       "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
       "published": "2026-12-23T11:41:17+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "url": "https://news.ycombinator.com/item?id=51021542",
-      "summary": "101 points · 80 comments",
-      "published": "2026-12-23T11:29:39+00:00"
     },
     {
       "source": "OSINT",
@@ -193,18 +307,18 @@
       "published": "2026-12-23T10:00:46+00:00"
     },
     {
+      "source": "SLASHDOT",
+      "title": "NASA Plans Christmas Eve Spacewalk To Repair Critical ISS Cooling System",
+      "url": "https://science.slashdot.org/story/26/12/23/0549201/nasa-plans-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "NASA has scheduled a Christmas Eve spacewalk after an ammonia pump failure knocked out one of the International Space Station's two primary cooling systems, forcing the crew to power down nonessential equipment to prevent overheating. NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk will need at least two, possibly three, spacewalks to install the 780-pound replacement pump and restore redundancy. Similar failures required spacewalks in 2010 and 2013. \"Overall, the Christmas Eve ou",
+      "published": "2026-12-23T10:00:00+00:00"
+    },
+    {
       "source": "OSINT",
       "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
       "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
       "published": "2026-12-23T09:34:17+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "summary": "346 points · 239 comments",
-      "published": "2026-12-23T08:57:45+00:00"
     },
     {
       "source": "OSINT",
@@ -222,38 +336,24 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "summary": "1106 points · 437 comments",
-      "published": "2026-12-23T08:07:08+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
-      "published": "2026-12-23T08:06:55+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Baldur's Gate II",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "summary": "222 points · 88 comments",
-      "published": "2026-12-23T07:10:24+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
       "title": "Moonshot Kimi 3.2 Flash",
       "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "summary": "326 points · 103 comments",
+      "summary": "438 points · 141 comments",
       "published": "2026-12-23T06:27:34+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "summary": "295 points · 34 comments",
-      "published": "2026-12-23T04:44:21+00:00"
+      "source": "SLASHDOT",
+      "title": "Chinese Satellite Weapon Test Marks 'Sputnik Moment' In New Space Race",
+      "url": "https://tech.slashdot.org/story/26/12/23/0459205/chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "An anonymous reader quotes a report from Reuters: When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijing had beaten the US to it. Though the missile, fired by the Shiyan-33 satellite, burned up in Earth's atmosphere without striking any of the test missiles launched from the ground, China had demonstrated technology that President Donald Trump has ple",
+      "published": "2026-12-23T05:00:00+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "FTC Sues Roblox For Allegedly Deceiving Parents About Child Safety",
+      "url": "https://yro.slashdot.org/story/26/12/22/2344230/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "The Federal Trade Commission, alongside Pennsylvania and Utah, has sued Roblox and CEO David Baszucki for allegedly failing to protect children from sexual predators and misleading parents about the platform's safety controls. The complaint (PDF) alleges that Roblox prioritizes user engagement over child safety, leaves portions of its text and voice chat unfiltered, and fails to give parents adequate control over whom their children interact with. TechCrunch reports: \"Roblox has known for years ",
+      "published": "2026-12-23T00:00:00+00:00"
     },
     {
       "source": "OSINT",
@@ -263,11 +363,32 @@
       "published": "2026-12-22T22:32:06+00:00"
     },
     {
+      "source": "SLASHDOT",
+      "title": "Amazon Ends Ban On Third-Party AI Shopping Agents With Instinct Deal",
+      "url": "https://slashdot.org/story/26/12/22/1747201/amazon-ends-ban-on-third-party-ai-shopping-agents-with-instinct-deal?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Amazon has struck its first shopping partnership with an external AI platform, reversing its longstanding policy of blocking third-party AI agents from accessing its site, reports CNBC. The deal allows AI startup Instinct to display Alexa-powered product recommendations directly within its chat interface using the Model Context Protocol (MCP), though shoppers must still complete purchases through Amazon's website or app. From the report: Since last year, Amazon has blocked dozens of external age",
+      "published": "2026-12-22T22:00:00+00:00"
+    },
+    {
       "source": "OSINT",
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
       "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
       "published": "2026-12-22T21:25:12+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "SpaceX Starship Achieves 'Holy Grail of Rocketry' With a 'Double Catch'",
+      "url": "https://science.slashdot.org/story/26/12/22/2015200/spacex-starship-achieves-holy-grail-of-rocketry-with-a-double-catch?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "SpaceX has successfully recovered both stages of an orbital rocket during a single mission for the first time in history, achieving what the company calls the \"holy grail of rocketry.\" After catching Starship's Super Heavy booster less than seven minutes after Monday's liftoff, SpaceX used the same launch tower's mechanical \"chopsticks\" to catch the upper stage Tuesday, more than 22 hours after launch. USA Today reports: The \"double catch\" represents a pivotal step toward Musk's dream of develop",
+      "published": "2026-12-22T21:00:00+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Google Deletes Blog Post Admitting AI Search Drives 'Far Fewer' Clicks To Websites",
+      "url": "https://tech.slashdot.org/story/26/12/22/1815223/google-deletes-blog-post-admitting-ai-search-drives-far-fewer-clicks-to-websites?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Search Engine Roundtable reports that Google has removed a blog post (archived source via Wayback Machine) acknowledging that AI-powered search engines are disrupting the longstanding relationship between websites and search crawlers, with \"far fewer people click[ing] through to see the source.\" The admission appears to contradict Google's previous claims that clicks remain stable with AI Overviews. The now-deleted blog post, titled \"Is your website AI-crawler ready? How to optimize content so b",
+      "published": "2026-12-22T20:00:00+00:00"
     },
     {
       "source": "OSINT",
@@ -277,39 +398,18 @@
       "published": "2026-12-22T18:50:58+00:00"
     },
     {
-      "source": "OSINT",
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
-      "published": "2026-12-22T17:42:41+00:00"
+      "source": "HACKER NEWS",
+      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+      "url": "https://github.com/manurueda/dardo",
+      "summary": "39 points · 10 comments",
+      "published": "2026-12-22T18:44:32+00:00"
     },
     {
-      "source": "OSINT",
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
-      "published": "2026-12-22T17:31:20+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-      "published": "2026-12-22T16:32:08+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-      "published": "2026-12-22T15:36:47+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-      "published": "2026-12-22T12:17:34+00:00"
+      "source": "HACKER NEWS",
+      "title": "Why Tonga Is Betting on Underwater Volcano Power",
+      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+      "summary": "87 points · 10 comments",
+      "published": "2026-12-22T13:59:05+00:00"
     },
     {
       "source": "CISA",
@@ -317,20 +417,6 @@
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk ",
       "published": "2026-12-22T12:00:00+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-      "published": "2026-12-22T11:11:31+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "C Appreciation: Curl",
-      "url": "https://aartaka.me/curl.html",
-      "summary": "45 points · 3 comments",
-      "published": "2026-12-22T03:05:33+00:00"
     },
     {
       "source": "OSINT",
@@ -407,13 +493,6 @@
       "title": "OFFIS DCMTK",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without Limits or Throttling Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germ",
-      "published": "2026-12-17T12:00:00+00:00"
-    },
-    {
-      "source": "CISA",
-      "title": "LPD-MAX LPD-503",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function Background Critical Infrastructure Sectors: Critical Manufacturing, Chemical Countries/Areas Deployed: Worldwide Company Headquarters Locat",
       "published": "2026-12-17T12:00:00+00:00"
     },
     {
