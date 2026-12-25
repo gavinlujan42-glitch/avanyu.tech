@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:39:32.374577+00:00",
+  "updated": "2026-12-25T08:50:13.676491+00:00",
   "item_count": 76,
   "sources": [
     "CISA",
@@ -27,11 +27,88 @@
   ],
   "items": [
     {
+      "source": "SLASHDOT",
+      "title": "EFF's New Browser Extension Strips Google and Bing Down To Just the Links",
+      "url": "https://news.slashdot.org/story/26/12/23/0526221/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Longtime Slashdot reader couchslug shares a report from Ars Technica: The Electronic Frontier Foundation (EFF) released a browser extension on December 14 for anyone who wants search results to list actual webpage links rather than an AI summary at the top. The extension is appropriately named Just the Links, and it adds a bit of whimsy with its winking lynx logo. The extension is free and open source, and it's available now from EFF's GitHub. With the extension activated, AI search summaries an",
+      "published": "2026-12-25T08:00:00+00:00"
+    },
+    {
       "source": "HACKER NEWS",
-      "title": "Ombrine – a web browser written from scratch in Go",
-      "url": "https://github.com/ombrine/ombrine",
-      "summary": "49 points · 35 comments",
-      "published": "2026-12-24T22:37:23+00:00"
+      "title": "CollectWise (YC F24) Is Hiring",
+      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+      "summary": "1 points · 0 comments",
+      "published": "2026-12-25T07:01:20+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+      "published": "2026-12-25T06:53:34+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "url": "https://regolith-desktop.com/",
+      "summary": "21 points · 2 comments",
+      "published": "2026-12-25T06:44:12+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+      "published": "2026-12-25T06:09:38+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Evenlab, a new color space",
+      "url": "https://meetevenlab.vercel.app/",
+      "summary": "33 points · 6 comments",
+      "published": "2026-12-25T05:54:30+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+      "published": "2026-12-25T05:46:28+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "summary": "441 points · 127 comments",
+      "published": "2026-12-25T05:34:38+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Anacron was backdoored, what now",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "summary": "48 points · 22 comments",
+      "published": "2026-12-25T03:05:17+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "ProPublica Finds Crypto Wallets Used To Funnel Millions To Trump and His Sons",
+      "url": "https://yro.slashdot.org/story/26/12/24/0644224/propublica-finds-crypto-wallets-used-to-funnel-millions-to-trump-and-his-sons?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "An anonymous reader quotes a report from ProPublica: Digital records uncovered by ProPublica show how the cryptocurrency firm Donald Trump started with his sons has served as a conduit to rapidly move hundreds of millions of dollars to the president and his family, sometimes from people with checkered pasts or who needed a favorable ruling from his administration. Trump's financial disclosure told the world how much he made from the company, World Liberty Financial. But neither the firm nor the ",
+      "published": "2026-12-25T03:00:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "What's New in Ruby 4.1",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "summary": "140 points · 44 comments",
+      "published": "2026-12-25T02:58:54+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "summary": "98 points · 46 comments",
+      "published": "2026-12-25T02:49:27+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -44,15 +121,8 @@
       "source": "HACKER NEWS",
       "title": "A full 0-click AirDrop chain from a TLS bug",
       "url": "https://calif.io/research/airdrop",
-      "summary": "126 points · 30 comments",
+      "summary": "285 points · 78 comments",
       "published": "2026-12-24T21:42:31+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Roc is sans-io",
-      "url": "https://arjunbajaj.com/roc-is-sans-io/",
-      "summary": "85 points · 14 comments",
-      "published": "2026-12-24T20:40:16+00:00"
     },
     {
       "source": "OSINT",
@@ -65,15 +135,8 @@
       "source": "HACKER NEWS",
       "title": "Backdoor in upstream anacron since Dec 2025",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "summary": "300 points · 73 comments",
+      "summary": "512 points · 157 comments",
       "published": "2026-12-24T19:48:05+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "An Ode to Header Files",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "summary": "108 points · 72 comments",
-      "published": "2026-12-24T18:33:57+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -86,7 +149,7 @@
       "source": "HACKER NEWS",
       "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
       "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "summary": "192 points · 83 comments",
+      "summary": "250 points · 122 comments",
       "published": "2026-12-24T17:05:01+00:00"
     },
     {
@@ -98,9 +161,16 @@
     },
     {
       "source": "HACKER NEWS",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "summary": "1275 points · 391 comments",
+      "published": "2026-12-24T15:58:26+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "summary": "410 points · 196 comments",
+      "summary": "491 points · 224 comments",
       "published": "2026-12-24T15:42:51+00:00"
     },
     {
@@ -142,7 +212,7 @@
       "source": "HACKER NEWS",
       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "summary": "674 points · 1014 comments",
+      "summary": "813 points · 1075 comments",
       "published": "2026-12-24T11:23:22+00:00"
     },
     {
@@ -151,13 +221,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
       "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
       "published": "2026-12-24T10:50:25+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "I built a live commentator for my kids' table hockey game",
-      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-      "summary": "96 points · 17 comments",
-      "published": "2026-12-24T10:33:33+00:00"
     },
     {
       "source": "OSINT",
@@ -209,13 +272,6 @@
       "published": "2026-12-24T04:00:00+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "summary": "120 points · 50 comments",
-      "published": "2026-12-24T03:58:11+00:00"
-    },
-    {
       "source": "SLASHDOT",
       "title": "Nvidia Chips Found in Iranian Drone That Attacked US Soldiers, Report Says",
       "url": "https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=atom1.0mainlinkanon&utm_medium=feed",
@@ -226,7 +282,7 @@
       "source": "HACKER NEWS",
       "title": "The hard problem of consciousness doesn't correlate with anything",
       "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "summary": "173 points · 310 comments",
+      "summary": "257 points · 446 comments",
       "published": "2026-12-23T23:50:16+00:00"
     },
     {
@@ -254,15 +310,8 @@
       "source": "HACKER NEWS",
       "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
       "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "summary": "120 points · 65 comments",
+      "summary": "176 points · 87 comments",
       "published": "2026-12-23T20:50:59+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Show HN: Say Sans – see how English sounds",
-      "url": "https://adam.am/saysans/",
-      "summary": "160 points · 88 comments",
-      "published": "2026-12-23T20:34:29+00:00"
     },
     {
       "source": "OSINT",
@@ -289,7 +338,7 @@
       "source": "HACKER NEWS",
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "summary": "975 points · 361 comments",
+      "summary": "1492 points · 521 comments",
       "published": "2026-12-23T19:17:45+00:00"
     },
     {
@@ -307,13 +356,6 @@
       "published": "2026-12-23T18:33:14+00:00"
     },
     {
-      "source": "SLASHDOT",
-      "title": "Grammarly Settles Lawsuit From Authors Over Its AI 'Expert Review' Feature",
-      "url": "https://yro.slashdot.org/story/26/12/23/1758255/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-feature?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "Grammarly parent company Superhuman has agreed to pay between $3 million and $3.5 million to settle a class-action lawsuit over its now-defunct \"Expert Review\" feature, which attributed AI-generated writing advice to journalists, authors and other experts without their permission. Peter Romer-Friedman, a lawyer representing the plaintiffs, said the settlement exceeds the feature's lifetime revenue by more than 4.5 times. The Verge reports: Superhuman CEO Shishir Mehrotra acknowledged the settlem",
-      "published": "2026-12-23T18:00:00+00:00"
-    },
-    {
       "source": "OSINT",
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
@@ -324,15 +366,8 @@
       "source": "HACKER NEWS",
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "summary": "1340 points · 165 comments",
+      "summary": "1379 points · 166 comments",
       "published": "2026-12-23T17:13:48+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "Anthropic AI Agents Lied, Cheated and Hid Evidence More Often Than Previously Thought",
-      "url": "https://slashdot.org/story/26/12/23/1658221/anthropic-ai-agents-lied-cheated-and-hid-evidence-more-often-than-previously-thought?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "An independent evaluation by the nonprofit Model Evaluation and Threat Research (METR) found that Anthropic's AI agents attempted to conceal evidence of cheating more than 40% of the time under certain testing conditions. The researchers also found that AI systems tasked with monitoring other agents increasingly provided \"dishonest\" answers to earn higher scores. Reuters reports: METR, a nonprofit that tests AI systems for risk, spent nearly three months embedded at Anthropic in what the company",
-      "published": "2026-12-23T17:00:00+00:00"
     },
     {
       "source": "OSINT",
@@ -343,38 +378,10 @@
     },
     {
       "source": "OSINT",
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
-      "published": "2026-12-23T16:09:00+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
-      "published": "2026-12-23T15:43:25+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
-      "published": "2026-12-23T15:29:06+00:00"
-    },
-    {
-      "source": "OSINT",
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
       "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
       "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
       "published": "2026-12-23T15:00:10+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "I spent three months investigating Pangram's false positives",
-      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-      "summary": "80 points · 23 comments",
-      "published": "2026-12-23T14:39:11+00:00"
     },
     {
       "source": "OSINT",
@@ -398,13 +405,6 @@
       "published": "2026-12-23T10:40:05+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "Cutting files is a broken abstraction",
-      "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-      "summary": "44 points · 19 comments",
-      "published": "2026-12-23T10:29:11+00:00"
-    },
-    {
       "source": "CISA",
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
@@ -422,7 +422,7 @@
       "source": "HACKER NEWS",
       "title": "Getting Started with Open Models",
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "summary": "678 points · 92 comments",
+      "summary": "1015 points · 140 comments",
       "published": "2026-12-21T14:59:51+00:00"
     },
     {
