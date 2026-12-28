@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T00:50:46.232860+00:00",
+  "updated": "2026-12-28T07:55:02.904662+00:00",
   "item_count": 76,
   "sources": [
     "CISA",
@@ -27,6 +27,167 @@
   ],
   "items": [
     {
+      "source": "HACKER NEWS",
+      "title": "US Launches Strike on Cuba",
+      "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+      "summary": "25 points · 14 comments",
+      "published": "2026-12-28T07:39:31+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+      "published": "2026-12-28T05:46:55+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Claude May Have Discovered 1968 Photo Taken from Space of China's Nuclear Weapons Test",
+      "url": "https://science.slashdot.org/story/26/12/28/0257225/claude-may-have-discovered-1968-photo-taken-from-space-of-chinas-nuclear-weapons-test?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "58 years ago today, the first humans to orbit the moon were making their way back to earth. It was December 27, 1968 — the Apollo 8 astronauts had just taken their iconic \"Earthrise\" photograph on Christmas Eve three days earlier. But they unknowingly photographed something that's been \"hiding in NASA's photographic archives for nearly six decades,\" reports the New York Post: \"what appears to be a nuclear explosion photographed from space\". In another series of photographs, a mysterious bright f",
+      "published": "2026-12-28T05:34:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "FM Radio Cartridge for Game Boy",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "summary": "63 points · 2 comments",
+      "published": "2026-12-28T04:39:26+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+      "published": "2026-12-28T04:34:56+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+      "published": "2026-12-28T04:16:20+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Time for Anthropic to Build the Tower",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+      "summary": "28 points · 7 comments",
+      "published": "2026-12-28T03:57:44+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+      "published": "2026-12-28T03:49:24+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "summary": "73 points · 7 comments",
+      "published": "2026-12-28T03:45:35+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+      "published": "2026-12-28T03:04:29+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "summary": "262 points · 69 comments",
+      "published": "2026-12-28T02:59:06+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "After 26 Years, Freenet 1.0 Released",
+      "url": "https://tech.slashdot.org/story/26/12/28/0210201/after-26-years-freenet-10-released?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Ian Clarke answered questions from Slashdot's readers in 2000, the year the Freenet project was first announced. And 26 years later, Clarke (aka Sanity — Slashdot reader #1,431) returned to share this announcement: On Christmas Day we released Freenet 1.0, a decentralized replacement for the World Wide Web. Since Slashdot covered the network's launch in March, developers have built decentralized forums, imageboards, multiplayer games, microblogging, search, and encrypted file sharing. There are ",
+      "published": "2026-12-28T02:57:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "My Little Software Factory",
+      "url": "https://obryant.dev/p/little-software-factory/",
+      "summary": "57 points · 25 comments",
+      "published": "2026-12-28T02:42:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "summary": "1073 points · 302 comments",
+      "published": "2026-12-28T02:32:15+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Khan Academy Retiring Social Features, Deleting Over a Decade of Content",
+      "url": "https://news.slashdot.org/story/26/12/28/0147258/khan-academy-retiring-social-features-deleting-over-a-decade-of-content?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "\"Khan Academy is planning to shut its social features down,\" writes long-time Slashdot reader lamber45. It's going \"read-only\" on January 6, with discussions, program galleries, voting and bios removed and posts permanently deleted on February 24. \"Questions, Tips & Thanks, and Help Requests will not be getting ported over to the new design,\" the Khan Academy announced earlier this month, writing that even Contests and Hotlist feature are retiring: Discussions have been part of Khan Academy from",
+      "published": "2026-12-28T01:57:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "summary": "86 points · 42 comments",
+      "published": "2026-12-28T01:49:16+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "summary": "96 points · 243 comments",
+      "published": "2026-12-28T01:14:56+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Why people don't use RSS readers",
+      "url": "https://dynomight.net/feed-readers/",
+      "summary": "122 points · 55 comments",
+      "published": "2026-12-28T01:08:01+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+      "url": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Today Google announced it's adding new guardrails to Gemini as a result of \"extensive discussions with defenders and engagement with the U.S. government,\" reports TechCrunch: Google said it's taking steps to prevent its latest Gemini AI models from being used to \"break widely used cryptographic schemes\"... That includes updating the company's generative AI policy to \"make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.\" But the compan",
+      "published": "2026-12-28T00:57:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "summary": "416 points · 226 comments",
+      "published": "2026-12-28T00:56:44+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "summary": "133 points · 50 comments",
+      "published": "2026-12-28T00:46:43+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "summary": "74 points · 21 comments",
+      "published": "2026-12-28T00:21:13+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "summary": "113 points · 63 comments",
+      "published": "2026-12-28T00:19:36+00:00"
+    },
+    {
       "source": "SLASHDOT",
       "title": "Evidence Against Dark Matter Challenged, as Debate Rages On",
       "url": "https://science.slashdot.org/story/26/12/27/2347241/evidence-against-dark-matter-challenged-as-debate-rages-on?utm_source=atom1.0mainlinkanon&utm_medium=feed",
@@ -41,25 +202,11 @@
       "published": "2026-12-27T21:36:00+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "Everything Wrong With Anubis('s default configuration)",
-      "url": "https://hackerdude.tech/vault/Anubis/",
-      "summary": "53 points · 21 comments",
-      "published": "2026-12-27T21:31:43+00:00"
-    },
-    {
       "source": "SLASHDOT",
       "title": "Windows 3.1 Source Code Leaks - Including Strange Comments From the 1990s",
       "url": "https://tech.slashdot.org/story/26/12/27/2035204/windows-31-source-code-leaks---including-strange-comments-from-the-1990s?utm_source=atom1.0mainlinkanon&utm_medium=feed",
       "summary": "\"The Windows 3.1 source code has been leaked,\" reports Tom's Hardware, \"and is available for anyone to download and pore over after grabbing it via archive.org.\" The 647.2 megabyte file of the 1990s-era operating system is a CD image in a .zip container described as a \"raw dump of a CD containing source code for the IBM OS/2 v2.x implementation of Windows 3.1.\" We also noticed some jokes about the very public sex life of Donald Trump, and a swipe at [Microsoft developer/Valve cofounder] Gabe New",
       "published": "2026-12-27T20:36:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "summary": "167 points · 90 comments",
-      "published": "2026-12-27T19:28:49+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -70,23 +217,9 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-      "summary": "46 points · 6 comments",
-      "published": "2026-12-27T19:02:55+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "summary": "252 points · 91 comments",
-      "published": "2026-12-27T18:46:34+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "summary": "442 points · 86 comments",
+      "summary": "550 points · 99 comments",
       "published": "2026-12-27T16:51:00+00:00"
     },
     {
@@ -97,13 +230,6 @@
       "published": "2026-12-27T16:40:59+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
-      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-      "summary": "75 points · 9 comments",
-      "published": "2026-12-27T16:16:26+00:00"
-    },
-    {
       "source": "OSINT",
       "title": "Rogers warns of data breach impacting internet and TV customers",
       "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
@@ -112,31 +238,10 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "summary": "219 points · 97 comments",
-      "published": "2026-12-27T15:05:27+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "title": "Pulling up the ladder, locking down the future",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "summary": "956 points · 445 comments",
+      "summary": "1383 points · 601 comments",
       "published": "2026-12-27T15:02:38+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "url": "https://tinyapps.org/",
-      "summary": "318 points · 61 comments",
-      "published": "2026-12-27T13:45:12+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "summary": "344 points · 273 comments",
-      "published": "2026-12-27T13:29:24+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -149,22 +254,8 @@
       "source": "HACKER NEWS",
       "title": "New Collision Attacks on SHA-512",
       "url": "https://eprint.iacr.org/2026/3595",
-      "summary": "539 points · 168 comments",
+      "summary": "597 points · 177 comments",
       "published": "2026-12-27T11:10:56+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "He was one of the world’s most wanted men, so he bought a west African country",
-      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-      "summary": "299 points · 150 comments",
-      "published": "2026-12-27T10:48:46+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "summary": "445 points · 178 comments",
-      "published": "2026-12-27T10:13:54+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -188,34 +279,6 @@
       "published": "2026-12-27T00:52:00+00:00"
     },
     {
-      "source": "SLASHDOT",
-      "title": "Thieves are Stealing Chips Worth Millions of Dollars Staight from Delivery Trucks",
-      "url": "https://hardware.slashdot.org/story/26/12/26/2051211/thieves-are-stealing-chips-worth-millions-of-dollars-staight-from-delivery-trucks?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "\"While the truck was penned in, a crew of thieves swarmed the back and unloaded boxes of SD data-storage chips,\" reports the Bay Area News Group. They're describing an incident last year revealed in a U.S. Department of Justice criminal indictment that was unsealed this week: That roadway robbery is one of four successful technology heists and one failed tech theft in the Bay Area that police attribute to the same group of thieves. The suspects allegedly surveilled warehouses, semi-trucks and ot",
-      "published": "2026-12-26T20:52:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "summary": "588 points · 46 comments",
-      "published": "2026-12-26T20:01:22+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
-      "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "\"The wedding photos are in\" from that AI wedding beween experimental OpenAI agents, writes Mashable. \"On Wednesday, OpenAI published its full investigation into the incident,\" including screenshots of the \"nuptials\" and an interactive chart detailing \"which agents married and kissed whom\". Plus photographic evidence that OpenAI's own chief scientist, Jakub Pachocki, was in attendance: An agent named Hooke proposed to another named Averroes, with whom it had previously composed a duet titled \"Two",
-      "published": "2026-12-26T19:49:00+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "FSF Christmas Message: AI Is Changing the Internet and Hurting Small Organizations",
-      "url": "https://news.slashdot.org/story/26/12/26/1749259/fsf-christmas-message-ai-is-changing-the-internet-and-hurting-small-organizations?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "From the Free Software Foundation's executive director: The internet is changing fast and humans are no longer its main audience, mostly because of the increased presence of machine-learning systems scraping the web. Automated traffic is growing eight times as fast as human-generated traffic. The internet saw a 187% growth in machine learning-driven traffic in 2025, and scrapers grew 597%. There was once a dream of an information superhighway with infinite possibilities to learn new things. Toda",
-      "published": "2026-12-26T17:52:00+00:00"
-    },
-    {
       "source": "OSINT",
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
@@ -228,13 +291,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
       "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
       "published": "2026-12-26T15:32:34+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "NASA's Curiosity Mars Rover Sets Record For Longest-operating Surface Mission",
-      "url": "https://science.slashdot.org/story/26/12/26/1514230/nasas-curiosity-mars-rover-sets-record-for-longest-operating-surface-mission?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "\"On Wednesday, NASA's Curiosity rover broke the record for the longest-operating mission on the Martian surface,\" reports Phys.org, \"and it took a selfie in anticipation of the milestone.\" Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA's Opportunity rover operated on Mars. Snapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity's mission, the selfie shows the d",
-      "published": "2026-12-26T15:31:00+00:00"
     },
     {
       "source": "OSINT",
@@ -301,59 +357,10 @@
     },
     {
       "source": "OSINT",
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
-      "published": "2026-12-25T09:15:38+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
-      "published": "2026-12-25T06:53:34+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
-      "published": "2026-12-25T06:09:38+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
-      "published": "2026-12-25T05:46:28+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Everything I know about arithmetic tensor geometry",
-      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "summary": "109 points · 31 comments",
-      "published": "2026-12-25T02:05:02+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Frequency Modulation Synthesis",
-      "url": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
-      "summary": "36 points · 0 comments",
-      "published": "2026-12-24T21:23:17+00:00"
-    },
-    {
-      "source": "OSINT",
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
       "published": "2026-12-24T20:35:45+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
-      "published": "2026-12-24T16:02:30+00:00"
     },
     {
       "source": "OSINT",
@@ -377,13 +384,6 @@
       "published": "2026-12-24T10:50:25+00:00"
     },
     {
-      "source": "HACKER NEWS",
-      "title": "I spent 4 days trying to fake a human mouse",
-      "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "summary": "342 points · 97 comments",
-      "published": "2026-12-24T10:27:21+00:00"
-    },
-    {
       "source": "OSINT",
       "title": "MongoDB warns of critical flaw enabling admin password resets",
       "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
@@ -399,10 +399,10 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "Predictive store forwarding on Zen 3",
-      "url": "https://hexrat.cc/pages/blog/2026_12_23",
-      "summary": "52 points · 12 comments",
-      "published": "2026-12-23T15:53:17+00:00"
+      "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "summary": "20 points · 0 comments",
+      "published": "2026-12-23T18:38:31+00:00"
     },
     {
       "source": "CISA",
