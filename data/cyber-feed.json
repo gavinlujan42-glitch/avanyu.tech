@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T02:16:31.164591+00:00",
+  "updated": "2026-12-29T09:55:22.215482+00:00",
   "item_count": 75,
   "sources": [
     "CISA",
@@ -27,39 +27,123 @@
   ],
   "items": [
     {
+      "source": "OSINT",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+      "published": "2026-12-29T09:16:32+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "published": "2026-12-29T08:14:58+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+      "published": "2026-12-29T07:50:25+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Scientists Discover Cosmic 'Giant Ring' That May Be Too Big To Exist",
+      "url": "https://science.slashdot.org/story/26/12/29/012207/scientists-discover-cosmic-giant-ring-that-may-be-too-big-to-exist?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "Astronomers have discovered a massive cosmic structure dubbed the \"Giant Ring\" that appears to surround the previously discovered Big Ring and extend from the Giant Arc. The finding could have \"profound implications for cosmology\" and \"may then indicate a potential challenge to the assumption of homogeneity,\" said study authors Alexia M. Lopez and Roger G. Clowes of Lancashire University. \"The huge size and intriguing ring-like morphology become hard to explain within our standard cosmological m",
+      "published": "2026-12-29T07:00:00+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "rm -rf /usr (2011)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "summary": "86 points · 29 comments",
+      "published": "2026-12-29T05:28:12+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+      "published": "2026-12-29T04:18:04+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
+      "published": "2026-12-29T04:07:44+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
+      "published": "2026-12-29T03:48:40+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Gratitude in the Time of Private Equity",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "summary": "71 points · 19 comments",
+      "published": "2026-12-29T03:48:08+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
+      "published": "2026-12-29T03:36:54+00:00"
+    },
+    {
+      "source": "SLASHDOT",
+      "title": "Big Scientific Publisher Down For Five Days Due To Cybersecurity Incident",
+      "url": "https://it.slashdot.org/story/26/12/28/2230244/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident?utm_source=atom1.0mainlinkanon&utm_medium=feed",
+      "summary": "An anonymous reader quotes a report from Ars Technica: Springer-Nature, which hosts all the journals from (as its name implies) Nature and Springer as well as the open-access BioMed Central, has been down since December 24th. Collectively, Nature and BioMed Central publish roughly 500 journals, and Springer handles many more. Trying to get an accurate, up-to-date account of just how many journals are affected is impossible, because going to any of the publisher's properties brings up a lightly b",
+      "published": "2026-12-29T03:30:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+      "published": "2026-12-29T03:18:00+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+      "published": "2026-12-29T03:17:05+00:00"
+    },
+    {
+      "source": "OSINT",
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
+      "published": "2026-12-29T03:01:25+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "summary": "295 points · 114 comments",
+      "published": "2026-12-29T01:30:04+00:00"
+    },
+    {
       "source": "HACKER NEWS",
       "title": "Removing a fraud prevention test from Claude",
       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "summary": "31 points · 12 comments",
+      "summary": "622 points · 422 comments",
       "published": "2026-12-29T01:18:53+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "Humane",
       "url": "https://www.yanirnulman.com/humane",
-      "summary": "13 points · 0 comments",
+      "summary": "221 points · 80 comments",
       "published": "2026-12-29T01:13:50+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
-      "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
-      "summary": "20 points · 8 comments",
-      "published": "2026-12-29T01:12:08+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Springer Nature websites offline for days after cyberattack",
-      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-      "summary": "34 points · 13 comments",
-      "published": "2026-12-29T01:05:50+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Inference Cooperative",
-      "url": "https://inference.coop/",
-      "summary": "30 points · 6 comments",
-      "published": "2026-12-29T00:18:46+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -67,13 +151,6 @@
       "url": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs?utm_source=atom1.0mainlinkanon&utm_medium=feed",
       "summary": "Anthropic's Addy Osmani, who works on Claude Code, has confirmed that the company quietly shipped a device inspection module called \"Umber Finch\" to some Claude Desktop users to help \"catch account farms and people who resell access to Claude.\" Osmani said the module doesn't read users' Claude conversations and has since been disabled, adding that the company would disclose more about how it works if it moves beyond the testing phase. Neowin reports: In an analysis of Umber Finch conducted by X ",
       "published": "2026-12-29T00:00:00+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "Progress in the slow removal of high memory",
-      "url": "https://lwn.net/Articles/1111617/",
-      "summary": "23 points · 0 comments",
-      "published": "2026-12-28T23:09:32+00:00"
     },
     {
       "source": "SLASHDOT",
@@ -93,7 +170,7 @@
       "source": "HACKER NEWS",
       "title": "The recovery of the Morris Worm's original source code, after 38 years",
       "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "summary": "91 points · 17 comments",
+      "summary": "225 points · 45 comments",
       "published": "2026-12-28T22:13:22+00:00"
     },
     {
@@ -121,21 +198,21 @@
       "source": "HACKER NEWS",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "summary": "704 points · 244 comments",
+      "summary": "951 points · 326 comments",
       "published": "2026-12-28T20:36:56+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "Time to DeClaude",
       "url": "https://de-claude.net/",
-      "summary": "1251 points · 272 comments",
+      "summary": "1711 points · 394 comments",
       "published": "2026-12-28T20:36:07+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "Linux man-pages are no longer maintained due to lack of funding",
       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "summary": "625 points · 309 comments",
+      "summary": "817 points · 369 comments",
       "published": "2026-12-28T20:16:25+00:00"
     },
     {
@@ -156,21 +233,21 @@
       "source": "HACKER NEWS",
       "title": "The Mind of a DeepSeek Engineer",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "summary": "296 points · 163 comments",
+      "summary": "606 points · 292 comments",
       "published": "2026-12-28T19:51:59+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "What will enter the public domain in 2027?",
       "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "summary": "299 points · 94 comments",
+      "summary": "455 points · 143 comments",
       "published": "2026-12-28T19:39:32+00:00"
     },
     {
       "source": "HACKER NEWS",
       "title": "Mosquito biting preferences at a large music festival",
       "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-      "summary": "119 points · 69 comments",
+      "summary": "195 points · 107 comments",
       "published": "2026-12-28T19:36:56+00:00"
     },
     {
@@ -191,12 +268,12 @@
       "source": "HACKER NEWS",
       "title": "Major breach of Ansible's official registry",
       "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "summary": "444 points · 100 comments",
+      "summary": "564 points · 151 comments",
       "published": "2026-12-28T17:00:54+00:00"
     },
     {
       "source": "OSINT",
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
       "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
       "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
       "published": "2026-12-28T17:00:39+00:00"
@@ -212,14 +289,14 @@
       "source": "HACKER NEWS",
       "title": "Claymation with Three.js",
       "url": "https://github.com/fournarin/claymation",
-      "summary": "620 points · 103 comments",
+      "summary": "837 points · 141 comments",
       "published": "2026-12-28T16:52:49+00:00"
     },
     {
       "source": "OSINT",
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
       "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
       "published": "2026-12-28T16:27:40+00:00"
     },
     {
@@ -245,13 +322,6 @@
     },
     {
       "source": "OSINT",
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
-      "published": "2026-12-28T15:47:05+00:00"
-    },
-    {
-      "source": "OSINT",
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
       "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
       "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
@@ -270,13 +340,6 @@
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
       "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
       "published": "2026-12-28T14:39:18+00:00"
-    },
-    {
-      "source": "HACKER NEWS",
-      "title": "OpenSSH 10.7",
-      "url": "https://www.openssh.org/releasenotes.html",
-      "summary": "521 points · 141 comments",
-      "published": "2026-12-28T13:41:43+00:00"
     },
     {
       "source": "OSINT",
@@ -307,60 +370,25 @@
       "published": "2026-12-28T12:00:00+00:00"
     },
     {
-      "source": "SLASHDOT",
-      "title": "Meta Ordered to Halt Sales of Its Smart Glasses in the Netherlands",
-      "url": "https://yro.slashdot.org/story/26/12/28/038253/meta-ordered-to-halt-sales-of-its-smart-glasses-in-the-netherlands?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "Reuters reports: A Dutch court on Thursday ordered U.S. tech giant Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed an unacceptable threat to privacy by enabling widespread covert filming. The interim ruling represents one of the world's most far-reaching restrictions yet on camera-equipped smart glasses and could encourage tougher enforcement of European privacy rules against Meta and its rivals as they seek to turn the technology into a mass",
-      "published": "2026-12-28T08:34:00+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
-      "published": "2026-12-28T05:46:55+00:00"
-    },
-    {
-      "source": "SLASHDOT",
-      "title": "Claude May Have Discovered 1968 Photo Taken from Space of China's Nuclear Weapons Test",
-      "url": "https://science.slashdot.org/story/26/12/28/0257225/claude-may-have-discovered-1968-photo-taken-from-space-of-chinas-nuclear-weapons-test?utm_source=atom1.0mainlinkanon&utm_medium=feed",
-      "summary": "58 years ago today, the first humans to orbit the moon were making their way back to earth. It was December 27, 1968 — the Apollo 8 astronauts had just taken their iconic \"Earthrise\" photograph on Christmas Eve three days earlier. But they unknowingly photographed something that's been \"hiding in NASA's photographic archives for nearly six decades,\" reports the New York Post: \"what appears to be a nuclear explosion photographed from space\". In another series of photographs, a mysterious bright f",
-      "published": "2026-12-28T05:34:00+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
-      "published": "2026-12-28T04:34:56+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
-      "published": "2026-12-28T04:16:20+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
-      "published": "2026-12-28T03:49:24+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
-      "published": "2026-12-28T03:04:29+00:00"
+      "source": "HACKER NEWS",
+      "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "url": "https://iamtechartist.com/medical-imaging/",
+      "summary": "11 points · 0 comments",
+      "published": "2026-12-28T10:18:12+00:00"
     },
     {
       "source": "HACKER NEWS",
-      "title": "DOS64SMP – x86-64 DOS Extender",
-      "url": "https://github.com/TheWhiteAmbit/dos64smp",
-      "summary": "11 points · 0 comments",
-      "published": "2026-12-27T21:19:58+00:00"
+      "title": "Milk and Cookies: An Abstract Algebra",
+      "url": "https://xorvoid.com/milk_and_cookies.html",
+      "summary": "29 points · 1 comments",
+      "published": "2026-12-28T09:13:51+00:00"
+    },
+    {
+      "source": "HACKER NEWS",
+      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "url": "https://github.com/kklemon/gpucc",
+      "summary": "44 points · 20 comments",
+      "published": "2026-12-27T22:56:12+00:00"
     },
     {
       "source": "OSINT",
@@ -378,38 +406,10 @@
     },
     {
       "source": "HACKER NEWS",
-      "title": "Lockfree Programming: A Mental Model",
-      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-      "summary": "48 points · 11 comments",
-      "published": "2026-12-27T02:22:32+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "published": "2026-12-26T16:49:38+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-      "published": "2026-12-26T15:32:34+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
-      "published": "2026-12-26T08:47:44+00:00"
-    },
-    {
-      "source": "OSINT",
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
-      "published": "2026-12-26T06:46:11+00:00"
+      "title": "NetBSD: The operating system that refuses to retire",
+      "url": "https://yespress.io/netbsd",
+      "summary": "83 points · 38 comments",
+      "published": "2026-12-27T08:02:30+00:00"
     },
     {
       "source": "CISA",
